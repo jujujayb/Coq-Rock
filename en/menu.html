@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Menu - Coq Rock</title>
+  <meta name="description" content="The menu of Coq Rock – La Suite in Quimper: burgers, homemade chicken tenders, salads, sandwiches, fish &amp; chips, drinks and set menus.">
+  <link rel="icon" href="../img/cropped-pfp-32x32.png" sizes="32x32">
+  <link rel="icon" href="../img/cropped-pfp-192x192.png" sizes="192x192">
+  <link rel="apple-touch-icon" href="../img/cropped-pfp-180x180.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lexend+Peta:wght@400;700&family=Open+Sans:ital,wght@0,400;0,700;1,400&family=Luckiest+Guy&family=Montserrat:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="alternate" hreflang="fr" href="https://coqrock.fr/carte.html">
+  <link rel="alternate" hreflang="en" href="https://coqrock.fr/en/menu.html">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/carte.css">
+</head>
+<body class="page-carte">
+
+  <!-- Icons (fries, drink, dessert, fish), used below with <use href="#..."> -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-frites" viewBox="0 0 32 32" fill="currentColor">
+      <rect x="9" y="3" width="3" height="13" rx="1.5"/><rect x="13.5" y="1" width="3" height="15" rx="1.5"/>
+      <rect x="18" y="2" width="3" height="14" rx="1.5"/><rect x="22" y="5" width="2.6" height="11" rx="1.3"/>
+      <rect x="6.5" y="6" width="2.6" height="10" rx="1.3"/>
+      <path d="M5 13c3 2 7 2.5 11 2.5S24 15 27 13l-2.4 16c-.2 1.2-1.2 2-2.4 2H9.8c-1.2 0-2.2-.8-2.4-2z"/>
+    </symbol>
+    <symbol id="i-boisson" viewBox="0 0 32 32" fill="currentColor">
+      <path d="M16.5 9 18.8 1.5h4.2v2h-2.7L18.6 9z"/>
+      <rect x="6" y="8.5" width="20" height="4" rx="1.5"/>
+      <path d="M7.5 14h17l-2 15.5c-.2 1-1 1.5-2 1.5h-9c-1 0-1.8-.5-2-1.5z"/>
+    </symbol>
+    <symbol id="i-dessert" viewBox="0 0 32 32" fill="currentColor">
+      <circle cx="11" cy="10" r="5.5"/><circle cx="18" cy="9" r="6"/>
+      <path d="M22.5 4.5 29 1l.8 1.4-6.2 3.6z"/>
+      <path d="M4 14h24c0 5.5-4.5 9-12 9S4 19.5 4 14z"/>
+      <rect x="14.5" y="22" width="3" height="5"/><rect x="10" y="27" width="12" height="3" rx="1.5"/>
+    </symbol>
+    <symbol id="i-poisson" viewBox="0 0 120 80" fill="currentColor">
+      <path d="M30 40c0-18 18-28 40-28 16 0 28 8 34 16l14-12-4 24 4 24-14-12c-6 8-18 16-34 16-22 0-40-10-40-28z"/>
+      <path d="M44 14 48 2l6 10 4-12 5 12 6-10 2 12z"/>
+      <circle cx="50" cy="34" r="5" fill="#0b1016"/><circle cx="50" cy="34" r="2" fill="currentColor"/>
+      <path d="M58 46c8-2 18-1 24 3-6 5-16 6-24 2z" fill="none" stroke="#0b1016" stroke-width="2.5"/>
+      <path d="M50 66l-2 10M60 67l1 10" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+      <path d="M10 26l10 4-8 3 10 4" fill="none" stroke="#ff3d0a" stroke-width="3" stroke-linejoin="round"/>
+    </symbol>
+  </svg>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="index.html"><img src="../img/inlineLogotype.png" alt="Coq Rock" width="1352" height="285"></a>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="menu.html" class="actif">Menu</a>
+        <a href="flash-burgers.html">Flash Burgers</a>
+        <a class="lang" href="../carte.html" lang="fr" hreflang="fr">FR</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="carte-hero">
+    <img src="../img/logo.png" alt="Coq Rock – La Suite" width="767" height="347">
+  </div>
+
+  <nav class="carte-nav" aria-label="Menu sections">
+    <a href="#burgers">Burgers</a>
+    <a href="#sandwichs">Sandwiches</a>
+    <a href="#salades">Salads</a>
+    <a href="#tenders">Tenders</a>
+    <a href="#fish">Fish &amp; Chips</a>
+    <a href="#a-cote">Sides</a>
+    <a href="#menus">Set Menus</a>
+    <a href="#boissons">Drinks</a>
+  </nav>
+
+  <!-- English version of carte.html: when a price changes, update BOTH files. -->
+  <main class="carte">
+
+    <!-- ===== BURGERS ===== -->
+    <section class="bloc" id="burgers">
+      <div class="cadre cadre-etoile">
+        <h2 class="gros-titre">Our Burgers</h2>
+        <ul class="liste">
+          <li>
+            <div class="ligne"><span class="nom">Coq French (White Bun)</span><span class="pointilles"></span><span class="prix">12€</span></div>
+            <p>Homemade burger sauce, Tenders, Caramelized onions, Cheddar, Camembert, Lettuce, Tomato.</p>
+          </li>
+          <li>
+            <div class="ligne"><span class="nom">Coq Indien (White Bun)</span><span class="pointilles"></span><span class="prix">12€</span></div>
+            <p>Homemade curry / ginger sauce, Tenders, Confit peppers, Cheddar, Goat cheese, Honey, Lettuce.</p>
+          </li>
+          <li>
+            <div class="ligne"><span class="nom">Coq Tattoo (Black Bun - Squid Ink)</span><span class="pointilles"></span><span class="prix">14€</span></div>
+            <p>Homemade Espelette pepper / paprika mayo, Tenders, Caramelized onions, Gouda, Bacon, Pickled gherkins, Emmental, Lettuce, Tomato.</p>
+          </li>
+          <li>
+            <div class="ligne"><span class="nom">Crousty Fish (Bun)</span><span class="pointilles"></span><span class="prix">14€</span></div>
+            <p>Homemade tartare sauce, Homemade breaded fish, BBQ sauce, Cheddar, Lettuce.</p>
+          </li>
+          <li>
+            <div class="ligne"><span class="nom">Coq Summer (Pink Bun - Beetroot): <span class="saison">Summer only (June to September)</span></span><span class="pointilles"></span><span class="prix">14€</span></div>
+            <p>Homemade mustard cream sauce, Tenders, Raw onions, Emmental, Carrot trio, Lettuce, Tomato.</p>
+          </li>
+          <li>
+            <div class="ligne"><span class="nom">Coq Dusse (White Bun): <span class="saison">Winter only (November to February)</span></span><span class="pointilles"></span><span class="prix">14€</span></div>
+            <p>Homemade mustard cream sauce, Tenders, Caramelized onions, Reblochon, Boiled potatoes, Rosette sausage, Raclette cheese, Lettuce.</p>
+          </li>
+          <li>
+            <div class="ligne"><span class="nom"><a href="flash-burgers.html" style="color:inherit">Flash Burger</a></span><span class="pointilles"></span><span class="prix">See the board</span></div>
+          </li>
+        </ul>
+        <div class="en-menu">
+          <span class="en-menu-titre">Make it a meal</span>
+          <span class="option" title="+ fries"><svg class="picto" aria-label="fries"><use href="#i-frites"/></svg> +3,50€</span>
+          <span class="option" title="+ fries + drink"><svg class="picto" aria-label="fries"><use href="#i-frites"/></svg><svg class="picto" aria-label="drink"><use href="#i-boisson"/></svg> +5,50€</span>
+          <span class="option" title="+ fries + drink + dessert"><svg class="picto" aria-label="fries"><use href="#i-frites"/></svg><svg class="picto" aria-label="drink"><use href="#i-boisson"/></svg><svg class="picto" aria-label="dessert"><use href="#i-dessert"/></svg> +8€</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SANDWICHS ===== -->
+    <section class="bloc" id="sandwichs">
+      <h2 class="gros-titre">Sandwiches <small>Fresh baguette</small></h2>
+      <ul class="liste">
+        <li>
+          <div class="ligne"><span class="nom">Coq Ricain</span><span class="pointilles"></span><span class="prix">11€</span></div>
+          <p>Choice of homemade sauce (Espelette pepper / paprika mayo or mustard cream), Tenders, Olive oil, Lettuce, Balsamic glaze, Fries.</p>
+        </li>
+        <li>
+          <div class="ligne"><span class="nom">Coq Club</span><span class="pointilles"></span><span class="prix">9,50€</span></div>
+          <p>Choice of homemade sauce (Espelette pepper / paprika mayo or mustard cream), Tenders, Olive oil, Lettuce, Balsamic glaze, Tomatoes.</p>
+        </li>
+      </ul>
+      <div class="en-menu">
+        <span class="en-menu-titre">Make it a meal</span>
+        <span class="option" title="+ drink"><svg class="picto" aria-label="drink"><use href="#i-boisson"/></svg> +2€</span>
+        <span class="option" title="+ drink + dessert"><svg class="picto" aria-label="drink"><use href="#i-boisson"/></svg><svg class="picto" aria-label="dessert"><use href="#i-dessert"/></svg> +4,50€</span>
+      </div>
+    </section>
+
+    <!-- ===== SALADES ===== -->
+    <section class="bloc" id="salades">
+      <h2 class="gros-titre">Our Salads</h2>
+      <ul class="liste">
+        <li>
+          <div class="ligne"><span class="nom">Coq Classic</span><span class="pointilles"></span><span class="prix">16€</span></div>
+          <p>Mixed salad greens, Tenders, Boiled potatoes, Tomatoes, Olive oil, Parmesan, Balsamic glaze, Flat-leaf parsley, Homemade Espelette pepper / paprika mayo.</p>
+        </li>
+        <li>
+          <div class="ligne"><span class="nom">Coq Hot Biquette</span><span class="pointilles"></span><span class="prix">16€</span></div>
+          <p>Mixed salad greens, Dried figs, Pecans, Olive oil, Balsamic glaze, Toast, Goat cheese, Runny honey, Grilled bacon, Homemade mustard cream sauce.</p>
+        </li>
+        <li>
+          <div class="ligne"><span class="nom">Coq Bowl: <span class="saison">Summer only (June to September)</span></span><span class="pointilles"></span><span class="prix">16€</span></div>
+          <p>Mixed salad greens, Tenders, Olive oil, Radishes, Carrot trio, Avocado, Melon, Raspberry balsamic glaze, Parmesan, Flat-leaf parsley, Homemade mustard cream sauce.</p>
+        </li>
+      </ul>
+      <div class="en-menu">
+        <span class="en-menu-titre">Make it a meal</span>
+        <span class="option" title="+ drink"><svg class="picto" aria-label="drink"><use href="#i-boisson"/></svg> +2€</span>
+        <span class="option" title="+ drink + dessert"><svg class="picto" aria-label="drink"><use href="#i-boisson"/></svg><svg class="picto" aria-label="dessert"><use href="#i-dessert"/></svg> +4,50€</span>
+      </div>
+    </section>
+
+    <!-- ===== TENDERS ===== -->
+    <section class="bloc tenders" id="tenders">
+      <h2 class="tenders-titre">Tenders (fried chicken breast in a cornflake crust)</h2>
+      <div class="tenders-cols">
+        <div>
+          <h3>À la carte</h3>
+          <ul class="liste">
+            <li><div class="ligne"><span class="nom">3 pieces</span><span class="pointilles"></span><span class="prix">5,50€</span></div></li>
+            <li><div class="ligne"><span class="nom">6 pieces</span><span class="pointilles"></span><span class="prix">10,50€</span></div></li>
+            <li><div class="ligne"><span class="nom">12 pieces</span><span class="pointilles"></span><span class="prix">19,50€</span></div></li>
+          </ul>
+        </div>
+        <div>
+          <h3>As a meal <small>(Mushroom sauce +2€)</small></h3>
+          <ul class="liste">
+            <li><div class="ligne"><span class="nom">3 pieces + Fries + Soft drink + Sauce</span><span class="pointilles"></span><span class="prix">12€</span></div></li>
+            <li><div class="ligne"><span class="nom">6 pieces + Fries + Soft drink + Sauce</span><span class="pointilles"></span><span class="prix">17€</span></div></li>
+          </ul>
+        </div>
+      </div>
+      <img class="tenders-coq" src="../img/coq-noir.png" alt="" width="211" height="285">
+    </section>
+
+    <!-- ===== FISH & CHIPS ===== -->
+    <section class="bloc fish" id="fish">
+      <div class="cadre">
+        <svg class="picto-fish" viewBox="0 0 120 80" aria-hidden="true"><use href="#i-poisson"/></svg>
+        <h2 class="gros-titre">Fish &amp; Chips</h2>
+        <ul class="liste">
+          <li>
+            <div class="ligne"><span class="nom">Fish of the Moment</span><span class="pointilles"></span><span class="prix">18€</span></div>
+            <p>Homemade batter with cider, buckwheat &amp; paprika, Homemade tartare sauce, Lemon wedge, Fresh fries.</p>
+          </li>
+        </ul>
+        <div class="en-menu">
+          <span class="en-menu-titre">Make it a meal</span>
+          <span class="option" title="+ drink"><svg class="picto" aria-label="drink"><use href="#i-boisson"/></svg> +2€</span>
+          <span class="option" title="+ drink + dessert"><svg class="picto" aria-label="drink"><use href="#i-boisson"/></svg><svg class="picto" aria-label="dessert"><use href="#i-dessert"/></svg> +4,50€</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== À CÔTÉ ===== -->
+    <section class="bloc" id="a-cote">
+      <h2 class="gros-titre">Sides &amp; Extras</h2>
+      <div class="colonnes">
+        <div>
+          <h3 class="sous-titre">Sides</h3>
+          <ul class="liste">
+            <li>
+              <div class="ligne"><span class="nom">Fresh Fries</span><span class="pointilles"></span><span class="prix">4,50€</span></div>
+              <p>Potatoes from La Ferme de Kerveloy (Pleyben), seasoned with our spice mix.</p>
+            </li>
+            <li>
+              <div class="ligne"><span class="nom">Pan-Fried Vegetables</span><span class="pointilles"></span><span class="prix">5€</span></div>
+              <p>Potatoes, carrots, courgettes, peppers, onions, garlic, mushrooms, olive oil, soy sauce, herbes de Provence.</p>
+            </li>
+          </ul>
+          <h3 class="sous-titre">Sauces</h3>
+          <ul class="liste">
+            <li>
+              <div class="ligne"><span class="nom">Homemade Sauces</span><span class="pointilles"></span><span class="prix">1,50€</span></div>
+              <p>Espelette pepper / paprika mayo, Mustard cream, Tartare, Curry / ginger.</p>
+            </li>
+            <li>
+              <div class="ligne"><span class="nom">Mushroom Sauce</span><span class="pointilles"></span><span class="prix">4€</span></div>
+              <p>Creamy mushroom sauce (“forestière”).</p>
+            </li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="sous-titre">Desserts</h3>
+          <ul class="liste">
+            <li>
+              <div class="ligne"><span class="nom">Fromage Blanc</span><span class="pointilles"></span><span class="prix">3,50€</span></div>
+              <p>Fresh creamy cheese with red berries, caramel or chocolate.</p>
+            </li>
+            <li>
+              <div class="ligne"><span class="nom">Fresh Fruit Mix: <span class="saison">Summer only</span></span><span class="pointilles"></span><span class="prix">4€</span></div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== MENUS SPÉCIAUX ===== -->
+    <section class="bloc" id="menus">
+      <h2 class="gros-titre">Set Menus</h2>
+      <div class="menus-speciaux">
+        <div class="menu-carte">
+          <h3>Coq’Tudiant <span class="prix">12,50€</span></h3>
+          <p class="condition">On presentation of a valid student card.</p>
+          <p class="formule">Burger + Fries + Soft drink + Sauce</p>
+          <p>White bun, homemade burger sauce, tenders, caramelized onions, cheddar, lettuce, tomato. Spiced fries, soft drink (25cl), Espelette pepper / paprika mayo or barbecue sauce.</p>
+        </div>
+        <div class="menu-carte">
+          <h3>P’tit Rocker <span class="prix">12€</span></h3>
+          <p class="condition">For kids up to 10 years old.</p>
+          <p class="formule">P’tit Coq burger + Fries + Soft drink + Dessert</p>
+          <p>Bun, homemade burger sauce, tenders, caramelized onions, double cheddar, tomato, lettuce. Fries, soft drink (25cl), sauce, fromage blanc (caramel, red berries or chocolate).</p>
+        </div>
+        <div class="menu-carte">
+          <h3>Bucket Tenders <span class="prix">24,50€</span></h3>
+          <p class="condition">Evenings only.</p>
+          <p class="formule">18 Tenders + 3 Sauces</p>
+          <p>Sauces of your choice, except mushroom sauce.</p>
+        </div>
+        <div class="menu-carte">
+          <h3>Coq DJ <span class="prix">20€</span></h3>
+          <p class="condition">During our party nights only.</p>
+          <p class="formule">Burger + Fries + Craft Beer 50cl</p>
+          <p>Any burger (except the Flash) and one sauce (except mushroom sauce).</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== BOISSONS ===== -->
+    <section class="bloc" id="boissons">
+      <h2 class="gros-titre">Drinks</h2>
+      <div class="colonnes">
+        <div>
+          <h3 class="sous-titre">Draught Beers</h3>
+          <div class="contenances"><span style="width:4.2em;text-align:right">25cl</span><span style="width:4.2em;text-align:right">50cl</span></div>
+          <ul class="liste">
+            <li class="multi"><div class="ligne"><span class="nom">Gallia Coq d’Habitude</span><span class="pointilles"></span><span class="prix"><span>3,20€</span><span>6€</span></span></div></li>
+            <li class="multi"><div class="ligne"><span class="nom">Beer of the Moment</span><span class="pointilles"></span><span class="prix"><span>3,90€</span><span>7,50€</span></span></div></li>
+            <li class="multi"><div class="ligne"><span class="nom">Mort Subite White</span><span class="pointilles"></span><span class="prix"><span>4€</span><span>7,80€</span></span></div></li>
+          </ul>
+
+          <h3 class="sous-titre">Bottled Beers</h3>
+          <ul class="liste">
+            <li>
+              <div class="ligne"><span class="nom">Brasserie de l’Hermine</span><span class="pointilles"></span><span class="prix">5,50€</span></div>
+              <p>Nénette, Voyou, Petite Fripouille, Triple Buse.</p>
+            </li>
+            <li><div class="ligne"><span class="nom">Desperados</span><span class="pointilles"></span><span class="prix">5€</span></div></li>
+            <li><div class="ligne"><span class="nom">Heineken 0.0</span><span class="pointilles"></span><span class="prix">3,50€</span></div></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="sous-titre">Wines</h3>
+          <div class="contenances"><span style="width:4.2em;text-align:right">12cl</span><span style="width:4.2em;text-align:right">25cl</span><span style="width:4.2em;text-align:right">50cl</span></div>
+          <ul class="liste">
+            <li class="multi"><div class="ligne"><span class="nom">Corsican Rosé</span><span class="pointilles"></span><span class="prix"><span>2,60€</span><span>5€</span><span>9,50€</span></span></div></li>
+            <li class="multi"><div class="ligne"><span class="nom">Côtes du Rhône (red)</span><span class="pointilles"></span><span class="prix"><span>2,60€</span><span>5€</span><span>9,50€</span></span></div></li>
+            <li class="multi"><div class="ligne"><span class="nom">Chardonnay (white)</span><span class="pointilles"></span><span class="prix"><span>2,60€</span><span>5€</span><span>9,50€</span></span></div></li>
+          </ul>
+
+          <h3 class="sous-titre">Other Drinks</h3>
+          <ul class="liste">
+            <li><div class="ligne"><span class="nom">Monaco / Twist</span><span class="pointilles"></span><span class="prix">3,80€</span></div></li>
+            <li><div class="ligne"><span class="nom">Kir (white wine)</span><span class="pointilles"></span><span class="prix">3,20€</span></div></li>
+            <li><div class="ligne"><span class="nom">Soft Drinks</span><span class="pointilles"></span><span class="prix">3€</span></div></li>
+            <li><div class="ligne"><span class="nom">Diabolo</span><span class="pointilles"></span><span class="prix">2,80€</span></div></li>
+            <li><div class="ligne"><span class="nom">Cordial with Water</span><span class="pointilles"></span><span class="prix">2,50€</span></div></li>
+            <li><div class="ligne"><span class="nom">Lavazza Coffee</span><span class="pointilles"></span><span class="prix">1,80€</span></div></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER (same on every page) ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <img class="logo-principal" src="../img/logo.png" alt="Coq Rock – La Suite" width="767" height="347" loading="lazy">
+      <p>Tuesday to Thursday: 12pm-2pm / 7pm-9pm</p>
+      <p>Friday and Saturday: 12pm-2pm / 7pm-10pm</p>
+      <p class="reseaux">21 rue du Frout, 29000 Quimper · <a href="https://www.instagram.com/coqrock_lasuite/" target="_blank" rel="noopener">Instagram</a></p>
+    </div>
+  </footer>
+
+</body>
+</html>
