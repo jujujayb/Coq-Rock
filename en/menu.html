@@ -43,7 +43,7 @@
       <circle cx="50" cy="34" r="5" fill="#0b1016"/><circle cx="50" cy="34" r="2" fill="currentColor"/>
       <path d="M58 46c8-2 18-1 24 3-6 5-16 6-24 2z" fill="none" stroke="#0b1016" stroke-width="2.5"/>
       <path d="M50 66l-2 10M60 67l1 10" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
-      <path d="M10 26l10 4-8 3 10 4" fill="none" stroke="#ff3d0a" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M10 26l10 4-8 3 10 4" fill="none" stroke="#dd5835" stroke-width="3" stroke-linejoin="round"/>
     </symbol>
   </svg>
 
@@ -59,9 +59,6 @@
     </div>
   </header>
 
-  <div class="carte-hero">
-    <img src="../img/logo.png" alt="Coq Rock – La Suite" width="767" height="347">
-  </div>
 
   <nav class="carte-nav" aria-label="Menu sections">
     <a href="#burgers">Burgers</a>
@@ -325,6 +322,22 @@
     </section>
 
   </main>
+
+  <script>
+    // Surligne dans la barre du haut la rubrique en cours de lecture
+    const liens = document.querySelectorAll('.carte-nav a');
+    const obs = new IntersectionObserver(entries => {
+      entries.forEach(e => {
+        if (!e.isIntersecting) return;
+        liens.forEach(l => {
+          const actif = l.getAttribute('href') === '#' + e.target.id;
+          l.classList.toggle('actif', actif);
+          if (actif) l.scrollIntoView({ block: 'nearest', inline: 'center', behavior: 'smooth' });
+        });
+      });
+    }, { rootMargin: '-30% 0px -65% 0px' });
+    document.querySelectorAll('.carte .bloc[id]').forEach(b => obs.observe(b));
+  </script>
 
   <!-- ===== FOOTER (same on every page) ===== -->
   <footer class="site-footer">

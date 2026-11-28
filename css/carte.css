@@ -3,7 +3,7 @@
    ========================================================= */
 .page-carte {
   --fond: #0b1016;      /* bleu nuit du menu papier */
-  --rouge: #ff3d0a;     /* orange vif des titres */
+  --rouge: #dd5835;     /* même orange que le reste du site */
   --creme: #f6e6ae;     /* noms des plats et prix */
   --font-gros: "Luckiest Guy", cursive;
   --font-menu: "Montserrat", sans-serif;
@@ -14,23 +14,25 @@
 
 .carte { max-width: 900px; margin: 0 auto; padding: 0 16px 40px; }
 
-/* ---------- Haut de page ---------- */
-.carte-hero {
-  text-align: center; padding: 30px 16px 40px;
-  background: url("../img/taches.png") center / cover no-repeat;
-}
-.carte-hero img { width: min(360px, 75%); margin: 0 auto; }
-
+/* ---------- Barre des rubriques (suit le scroll) ---------- */
 .carte-nav {
-  display: flex; gap: 8px; flex-wrap: wrap; justify-content: center;
-  margin: 0 auto 56px; padding: 0 16px; max-width: 1100px;
+  position: sticky; top: 0; z-index: 40;
+  display: flex; gap: 8px; justify-content: center;
+  padding: 12px 16px; margin: 8px 0 48px;
+  background: rgba(11, 16, 22, .92);
+  backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+  border-bottom: 1px solid rgba(255,255,255,.08);
+  overflow-x: auto; scrollbar-width: none;
 }
+.carte-nav::-webkit-scrollbar { display: none; }
 .carte-nav a {
+  flex: none;
   font-family: var(--font-gros); font-size: 1rem; letter-spacing: .03em;
   color: var(--creme); text-decoration: none;
   border: 2px solid var(--rouge); padding: 6px 14px 3px;
+  transition: background .2s, color .2s;
 }
-.carte-nav a:hover { background: var(--rouge); color: #000; opacity: 1; }
+.carte-nav a:hover, .carte-nav a.actif { background: var(--rouge); color: #000; opacity: 1; }
 
 /* ---------- Gros titres ---------- */
 .gros-titre {
@@ -42,7 +44,7 @@
   font-size: .32em; margin-left: 10px; letter-spacing: .02em; white-space: nowrap;
 }
 
-.bloc { margin: 0 0 72px; scroll-margin-top: 20px; position: relative; }
+.bloc { margin: 0 0 72px; scroll-margin-top: 90px; position: relative; }
 
 /* Cadre orange (burgers, fish & chips) */
 .cadre { border: 2px solid var(--rouge); padding: 0 32px 28px; margin-top: 2.2rem; }
@@ -135,7 +137,13 @@
 .menu-carte p { margin: 4px 0 0; font-size: .92rem; }
 
 /* ---------- Mobile ---------- */
+@media (max-width: 1000px) {
+  .carte-nav { justify-content: flex-start; }
+}
+
 @media (max-width: 700px) {
+  .carte-nav { padding: 10px 16px; margin-bottom: 32px; }
+  .carte-nav a { font-size: .9rem; padding: 5px 11px 2px; }
   .cadre { padding: 0 16px 22px; }
   .cadre > .gros-titre { margin-left: -24px; }
   .en-menu { gap: 12px 24px; font-size: 1.15rem; }

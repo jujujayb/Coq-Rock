@@ -17,20 +17,29 @@
 </head>
 <body>
 
-  <!-- ===== HEADER ===== -->
-  <header class="hero fond-tache">
+  <!-- ===== BARRE DE MENU (reste en haut quand on scrolle) ===== -->
+  <header class="topbar" id="topbar">
     <div class="container">
-      <img class="logo-principal" src="../img/logo.png" alt="Coq Rock – La Suite" width="767" height="347">
-      <p class="accroche">Tenders • Burgers • Sandwiches • Fish &amp; Chips</p>
-      <p class="adresse">Coq Rock “La Suite”, 21 rue du Frout, 29000 Quimper</p>
-      <nav class="nav">
+      <a class="topbar-logo" href="index.html"><img src="../img/inlineLogotype.png" alt="Coq Rock" width="1352" height="285"></a>
+      <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="topnav"><span></span></button>
+      <nav class="nav topnav" id="topnav">
         <a href="index.html" class="actif">Home</a>
         <a href="menu.html">Menu</a>
         <a href="flash-burgers.html">Flash Burgers</a>
         <a class="lang" href="../index.html" lang="fr" hreflang="fr">FR</a>
+        <a class="cta" href="menu.html">See the menu</a>
       </nav>
     </div>
   </header>
+
+  <!-- ===== HEADER ===== -->
+  <section class="hero fond-tache">
+    <div class="container">
+      <img class="logo-principal" src="../img/logo.png" alt="Coq Rock – La Suite" width="767" height="347">
+      <p class="accroche">Tenders • Burgers • Sandwiches • Fish &amp; Chips</p>
+      <p class="adresse">Coq Rock “La Suite”, 21 rue du Frout, 29000 Quimper</p>
+    </div>
+  </section>
 
   <main>
     <!-- ===== OUR RESTAURANT ===== -->
@@ -90,6 +99,19 @@
       </div>
     </section>
   </main>
+
+  <script>
+    // Barre du haut : plus opaque quand on scrolle + menu burger sur mobile
+    const bar = document.getElementById('topbar');
+    const burger = bar.querySelector('.burger');
+    const maj = () => bar.classList.toggle('scrolled', window.scrollY > 10);
+    addEventListener('scroll', maj, { passive: true }); maj();
+    burger.addEventListener('click', () => {
+      const ouvert = bar.classList.toggle('open');
+      burger.setAttribute('aria-expanded', ouvert);
+    });
+    bar.querySelectorAll('.topnav a').forEach(a => a.addEventListener('click', () => bar.classList.remove('open')));
+  </script>
 
   <!-- ===== FOOTER (same on every page) ===== -->
   <footer class="site-footer">
