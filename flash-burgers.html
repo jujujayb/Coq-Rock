@@ -36,255 +36,328 @@
     <p class="intro-page">Le burger flash est une création éphémère qui ne reste à la carte que pour une courte période. Les recettes changent souvent, et parfois les ingrédients sont révélés au dernier moment… ou via des jeux avec notre communauté.</p>
 
     <!-- =====================================================
-         NOUVEAU FLASH BURGER :
-         1. mets la photo (carrée, ~800px) dans img/flash/
-         2. copie un bloc <article>…</article> ci-dessous, colle-le où tu veux
-         3. change le nom de la photo, le titre et la composition
+         NOUVEAU FLASH BURGER (saison 2) :
+         1. mets la photo (carrée, ~800px, .jpg) dans img/flash/
+         2. dans « Saison 2 », remplace la carte mystère par une carte
+            <article class="flash">…</article> copiée de la saison 1
+         3. change la photo, le numéro, le nom et la composition
          ===================================================== -->
 
-    <article class="flash">
-      <img src="img/flash/pogi.jpg" alt="Pogi Burger #1" loading="lazy" width="800" height="800">
-      <div class="infos">
-        <h2>Pogi Burger #1</h2>
-        <p class="compo">Composition</p>
-        <p>Pain buns, Mayo citron, miel &amp; moutarde, Tenders, Pickles d’oignons jaunes, Emmental &amp; tomme d’Auvergne, Pickles de cornichons, Chips au parmesan, Tomates séchées, Salade.</p>
+    <!-- ===== SAISON 2 ===== -->
+    <section class="saison">
+      <h2>Saison 2</h2>
+      <div class="flash-grille">
+        <article class="flash flash-mystere">
+          <div class="mystere" aria-hidden="true">?</div>
+          <span class="flash-num">#1</span>
+          <div class="flash-bas"><h3>Bientôt…</h3></div>
+        </article>
       </div>
-    </article>
+    </section>
 
-    <article class="flash">
-      <img src="img/flash/bappe.jpg" alt="Coq Bappé #2" loading="lazy" width="800" height="800">
-      <div class="infos">
-        <h2>Coq Bappé #2</h2>
-        <p class="compo">Composition</p>
-        <p>Pain buns, Sauce mayo / tomates / harissa, Tenders maison, Oignons confits, Camembert, Saucisson à l’ail, Cheddar, Blue chips, Salade.</p>
+    <!-- ===== SAISON 1 ===== -->
+    <section class="saison">
+      <h2>Saison 1</h2>
+      <div class="flash-grille">
+        <article class="flash">
+          <img src="img/flash/pogi.jpg" alt="Pogi Burger" loading="lazy" width="800" height="800">
+          <span class="flash-num">#1</span>
+          <details>
+            <summary><h3>Pogi Burger</h3><span class="plus" aria-label="Voir la composition"></span></summary>
+            <div class="flash-compo">
+              <p class="compo">Composition</p>
+              <p>Pain buns, Mayo citron, miel &amp; moutarde, Tenders, Pickles d’oignons jaunes, Emmental &amp; tomme d’Auvergne, Pickles de cornichons, Chips au parmesan, Tomates séchées, Salade.</p>
+            </div>
+          </details>
+        </article>
+        <article class="flash">
+          <img src="img/flash/bappe.jpg" alt="Coq Bappé" loading="lazy" width="800" height="800">
+          <span class="flash-num">#2</span>
+          <details>
+            <summary><h3>Coq Bappé</h3><span class="plus" aria-label="Voir la composition"></span></summary>
+            <div class="flash-compo">
+              <p class="compo">Composition</p>
+              <p>Pain buns, Sauce mayo / tomates / harissa, Tenders maison, Oignons confits, Camembert, Saucisson à l’ail, Cheddar, Blue chips, Salade.</p>
+            </div>
+          </details>
+        </article>
+        <article class="flash">
+          <img src="img/flash/wave.jpg" alt="Big Wave" loading="lazy" width="800" height="800">
+          <span class="flash-num">#3</span>
+          <details>
+            <summary><h3>Big Wave</h3><span class="plus" aria-label="Voir la composition"></span></summary>
+            <div class="flash-compo">
+              <p class="compo">Composition</p>
+              <p>Pain noir, sauce citron &amp; ciboulette, tenders croustillants, crevettes, pomme Granny, menthe…</p>
+            </div>
+          </details>
+        </article>
+        <article class="flash">
+          <img src="img/flash/atomiq.jpg" alt="Coq Atomiq" loading="lazy" width="800" height="800">
+          <span class="flash-num">#4</span>
+          <details>
+            <summary><h3>Coq Atomiq</h3><span class="plus" aria-label="Voir la composition"></span></summary>
+            <div class="flash-compo">
+              <p class="compo">Composition</p>
+              <p>Pain blanc, sauce paprika &amp; piments, tenders croustillants, chorizo, poivrons caramélisés…</p>
+            </div>
+          </details>
+        </article>
+        <article class="flash">
+          <img src="img/flash/valeska.jpg" alt="Coq Valeska" loading="lazy" width="800" height="800">
+          <span class="flash-num">#5</span>
+          <details>
+            <summary><h3>Coq Valeska</h3><span class="plus" aria-label="Voir la composition"></span></summary>
+            <div class="flash-compo">
+              <p class="compo">Composition</p>
+              <p>Pain rose betterave, sauce “Full Black”, tenders maison, cheddar pimenté, coleslaw, pickles…</p>
+            </div>
+          </details>
+        </article>
+        <article class="flash">
+          <img src="img/flash/maroni.jpg" alt="Coq Maroni" loading="lazy" width="800" height="800">
+          <span class="flash-num">#6</span>
+          <details>
+            <summary><h3>Coq Maroni</h3><span class="plus" aria-label="Voir la composition"></span></summary>
+            <div class="flash-compo">
+              <p class="compo">Composition</p>
+              <p>Pain blanc, pesto, tenders maison, mozzarella fondante, jambon de Parme, parmesan…</p>
+            </div>
+          </details>
+        </article>
+        <article class="flash">
+          <img src="img/flash/wayne.jpg" alt="Coq Wayne" loading="lazy" width="800" height="800">
+          <span class="flash-num">#7</span>
+          <details>
+            <summary><h3>Coq Wayne</h3><span class="plus" aria-label="Voir la composition"></span></summary>
+            <div class="flash-compo">
+              <p class="compo">Composition</p>
+              <p>Pain noir, sauce “Full Black”, tenders croustillants, champignons poêlés, bacon…</p>
+            </div>
+          </details>
+        </article>
+        <article class="flash">
+          <img src="img/flash/feeling.jpg" alt="Feeling Good" loading="lazy" width="800" height="800">
+          <span class="flash-num">#8</span>
+          <details>
+            <summary><h3>Feeling Good</h3><span class="plus" aria-label="Voir la composition"></span></summary>
+            <div class="flash-compo">
+              <p class="compo">Composition</p>
+              <p>Pain noir, Mayo Full Black, Tenders maison, Oignons confits &amp; caramélisés, Cheddar, Poire confite au miel &amp; poivre, Pickles de cornichons, Gouda, Salade, Tomate.</p>
+            </div>
+          </details>
+        </article>
+        <article class="flash">
+          <img src="img/flash/godfather.jpg" alt="Godfather of Soul" loading="lazy" width="800" height="800">
+          <span class="flash-num">#9</span>
+          <details>
+            <summary><h3>Godfather of Soul</h3><span class="plus" aria-label="Voir la composition"></span></summary>
+            <div class="flash-compo">
+              <p class="compo">Composition</p>
+              <p>Pain noir, Sauce burger Full Black, Tenders maison, Oignons rouges, Double cheddar au poivre, Saucisse hot-dog, Chou rouge, Salade, Tomate.</p>
+            </div>
+          </details>
+        </article>
+        <article class="flash">
+          <img src="img/flash/norris.jpg" alt="Coq Norris" loading="lazy" width="800" height="800">
+          <span class="flash-num">#10</span>
+          <details>
+            <summary><h3>Coq Norris</h3><span class="plus" aria-label="Voir la composition"></span></summary>
+            <div class="flash-compo">
+              <p class="compo">Composition</p>
+              <p>Pain hot-dog, Sauce BBQ, Tenders maison, Oignons frits, Double cheddar aux piments, Viande de Grison, Pickles, Salade, Tomate.</p>
+            </div>
+          </details>
+        </article>
+        <article class="flash">
+          <img src="img/flash/love.jpg" alt="Coq In Love" loading="lazy" width="800" height="800">
+          <span class="flash-num">#11</span>
+          <details>
+            <summary><h3>Coq In Love</h3><span class="plus" aria-label="Voir la composition"></span></summary>
+            <div class="flash-compo">
+              <p class="compo">Composition</p>
+              <p>Pain rose à la betterave, Sauce Pink (mayo, fruits rouges, miel &amp; citron), Tenders maison, Double gouda, Confit framboise, Oignons rouges, Choux, Salade &amp; Tomate.</p>
+            </div>
+          </details>
+        </article>
+        <article class="flash">
+          <img src="img/flash/yakuza.jpg" alt="Yakuza Crispy" loading="lazy" width="800" height="800">
+          <span class="flash-num">#12</span>
+          <details>
+            <summary><h3>Yakuza Crispy</h3><span class="plus" aria-label="Voir la composition"></span></summary>
+            <div class="flash-compo">
+              <p class="compo">Composition</p>
+              <p>Pain buns, mayo wasabi, tenders maison, chou rouge, double cheddar, concombre, oignons frits, avocat, salade.</p>
+            </div>
+          </details>
+        </article>
+        <article class="flash">
+          <img src="img/flash/ragnarock.jpg" alt="Coq Ragnarock" loading="lazy" width="800" height="800">
+          <span class="flash-num">#13</span>
+          <details>
+            <summary><h3>Coq Ragnarock</h3><span class="plus" aria-label="Voir la composition"></span></summary>
+            <div class="flash-compo">
+              <p class="compo">Composition</p>
+              <p>Pain blanc, Sauce tartare, Tenders maison, Oignons crus, Gouda, Bacon, Pickles de cornichons, Cheddar, Saumon fumé, Algues, Zeste de citron, Salade.</p>
+            </div>
+          </details>
+        </article>
+        <article class="flash">
+          <img src="img/flash/rois.jpg" alt="Coq Des Rois" loading="lazy" width="800" height="800">
+          <span class="flash-num">#14</span>
+          <details>
+            <summary><h3>Coq Des Rois</h3><span class="plus" aria-label="Voir la composition"></span></summary>
+            <div class="flash-compo">
+              <p class="compo">Composition</p>
+              <p>Pain burger brioché au beurre salé, Sauce Royale d’Armorique (miel, cidre &amp; poivre), Tenders maison, Oignons confits, Gouda, Fondue de poireaux &amp; andouille de Guémené, Tomme d’Auvergne, Salade.</p>
+            </div>
+          </details>
+        </article>
+        <article class="flash">
+          <img src="img/flash/noel.jpg" alt="Coq Noël" loading="lazy" width="800" height="800">
+          <span class="flash-num">#15</span>
+          <details>
+            <summary><h3>Coq Noël</h3><span class="plus" aria-label="Voir la composition"></span></summary>
+            <div class="flash-compo">
+              <p class="compo">Composition</p>
+              <p>Pain Buns, Sauce de Noël (mayo, moutarde à l’ancienne, jus de citron, sel/poivre, cannelle), Tenders, Reblochon &amp; Cheddar, Compotée de pommes caramélisées, Bacon enrobé de sirop d’érable, Salade.</p>
+            </div>
+          </details>
+        </article>
+        <article class="flash">
+          <img src="img/flash/batay.jpg" alt="Coq Batay" loading="lazy" width="800" height="800">
+          <span class="flash-num">#16</span>
+          <details>
+            <summary><h3>Coq Batay</h3><span class="plus" aria-label="Voir la composition"></span></summary>
+            <div class="flash-compo">
+              <p class="compo">Composition</p>
+              <p>Pain buns, Sauce curry gingembre maison, Tenders, Oignons, Gouda fondant, Saucisse rougail façon île intense, Tomates, Salade.</p>
+            </div>
+          </details>
+        </article>
+        <article class="flash">
+          <img src="img/flash/stranger.jpg" alt="Coq Stranger" loading="lazy" width="800" height="800">
+          <span class="flash-num">#17</span>
+          <details>
+            <summary><h3>Coq Stranger</h3><span class="plus" aria-label="Voir la composition"></span></summary>
+            <div class="flash-compo">
+              <p class="compo">Composition</p>
+              <p>Sauce hamburger maison, Salade &amp; tomate, Chips de betterave, Pickles de cornichons, Mayo Espelette / paprika marbrée, Tenders maison, Oignon cru, Double cheddar, Chorizo.</p>
+            </div>
+          </details>
+        </article>
+        <article class="flash">
+          <img src="img/flash/machete.jpg" alt="Coq Machete" loading="lazy" width="800" height="800">
+          <span class="flash-num">#18</span>
+          <details>
+            <summary><h3>Coq Machete</h3><span class="plus" aria-label="Voir la composition"></span></summary>
+            <div class="flash-compo">
+              <p class="compo">Composition</p>
+              <p>Pain blanc, Sauce guacamol maison, Tenders, Poivrons, Jalapeños, Nachos, Cheddar, Salade, Mayo piment d’Espelette.</p>
+            </div>
+          </details>
+        </article>
+        <article class="flash">
+          <img src="img/flash/cendre.jpg" alt="Coq Cendré" loading="lazy" width="800" height="800">
+          <span class="flash-num">#19</span>
+          <details>
+            <summary><h3>Coq Cendré</h3><span class="plus" aria-label="Voir la composition"></span></summary>
+            <div class="flash-compo">
+              <p class="compo">Composition</p>
+              <p>Pain blanc, Sauce forestière maison, Tenders, Oignons, Gouda + raclette, Champignon cru, Saucisson à l’ail, Salade, Mayo Maison.</p>
+            </div>
+          </details>
+        </article>
+        <article class="flash">
+          <img src="img/flash/douille.jpg" alt="Coq Douille" loading="lazy" width="800" height="800">
+          <span class="flash-num">#20</span>
+          <details>
+            <summary><h3>Coq Douille</h3><span class="plus" aria-label="Voir la composition"></span></summary>
+            <div class="flash-compo">
+              <p class="compo">Composition</p>
+              <p>Pain Buns, Compotée pomme / cannelle / miel maison, Andouille de Guémené, Tenders, Oignons confits, Double gouda, Salade, Sauce burger maison.</p>
+            </div>
+          </details>
+        </article>
+        <article class="flash">
+          <img src="img/flash/voodoo.jpg" alt="Coq Black Voodoo" loading="lazy" width="800" height="800">
+          <span class="flash-num">#21</span>
+          <details>
+            <summary><h3>Coq Black Voodoo</h3><span class="plus" aria-label="Voir la composition"></span></summary>
+            <div class="flash-compo">
+              <p class="compo">Composition</p>
+              <p>Pain Noir, Sauce Zombie, Tenders, Oignons, Double Cheddar, Chorizo, Pickles Cornichons, Blue Chips, Salade, Tomate, Sauce Dracula (BBQ).</p>
+            </div>
+          </details>
+        </article>
+        <article class="flash">
+          <img src="img/flash/musclor.jpg" alt="Coq Musclor" loading="lazy" width="800" height="800">
+          <span class="flash-num">#22</span>
+          <details>
+            <summary><h3>Coq Musclor</h3><span class="plus" aria-label="Voir la composition"></span></summary>
+            <div class="flash-compo">
+              <p class="compo">Composition</p>
+              <p>Pain Buns, Sauce Burger, Double Tenders, Oignons Confits, Triple Cheddar, Double Bacon, Oeufs Brouillés, Salade.</p>
+            </div>
+          </details>
+        </article>
+        <article class="flash">
+          <img src="img/flash/nanaf.jpg" alt="Coq Nanaf" loading="lazy" width="800" height="800">
+          <span class="flash-num">#23</span>
+          <details>
+            <summary><h3>Coq Nanaf</h3><span class="plus" aria-label="Voir la composition"></span></summary>
+            <div class="flash-compo">
+              <p class="compo">Composition</p>
+              <p>Pain Blanc, Mayo Espelette Paprika, Tenders, Oignons Confits, Gouda, Pâté Hénaff, Cornichons, Salade et Crème de Moutarde.</p>
+            </div>
+          </details>
+        </article>
+        <article class="flash">
+          <img src="img/flash/tuche.jpg" alt="Coq Tuche" loading="lazy" width="800" height="800">
+          <span class="flash-num">#24</span>
+          <details>
+            <summary><h3>Coq Tuche</h3><span class="plus" aria-label="Voir la composition"></span></summary>
+            <div class="flash-compo">
+              <p class="compo">Composition</p>
+              <p>Buns, Moutarde, Tenders, Oignons confits, Maroilles, Pickles cornichon, Frites, Salade, Tomate, Sauce BBQ, Salami.</p>
+            </div>
+          </details>
+        </article>
+        <article class="flash">
+          <img src="img/flash/pacino.jpg" alt="Coq Pacino" loading="lazy" width="800" height="800">
+          <span class="flash-num">#25</span>
+          <details>
+            <summary><h3>Coq Pacino</h3><span class="plus" aria-label="Voir la composition"></span></summary>
+            <div class="flash-compo">
+              <p class="compo">Composition</p>
+              <p>Pain Blanc, Sauce Pesto Basilic, Tenders, Oignons Confits, Parmesan, Jambon de Pays, Mozzarella, Salade, Tomates.</p>
+            </div>
+          </details>
+        </article>
+        <article class="flash">
+          <img src="img/flash/penncarn.jpg" alt="Coq Penn Carn" loading="lazy" width="800" height="800">
+          <span class="flash-num">#26</span>
+          <details>
+            <summary><h3>Coq Penn Carn</h3><span class="plus" aria-label="Voir la composition"></span></summary>
+            <div class="flash-compo">
+              <p class="compo">Composition</p>
+              <p>Pain Blanc, Mayo, Tenders, Lard, Gouda, Camembert, Tomate, Salade.</p>
+            </div>
+          </details>
+        </article>
+        <article class="flash">
+          <img src="img/flash/fuego.jpg" alt="Coq Fuego" loading="lazy" width="800" height="800">
+          <span class="flash-num">#27</span>
+          <details>
+            <summary><h3>Coq Fuego</h3><span class="plus" aria-label="Voir la composition"></span></summary>
+            <div class="flash-compo">
+              <p class="compo">Composition</p>
+              <p>Pain Buns, Mayo, Tenders, Poivrons, Gouda, Chorizo, Cheddar, Tomate, Salade.</p>
+            </div>
+          </details>
+        </article>
       </div>
-    </article>
-
-    <article class="flash">
-      <img src="img/flash/wave.jpg" alt="Big Wave #3" loading="lazy" width="800" height="800">
-      <div class="infos">
-        <h2>Big Wave #3</h2>
-        <p class="compo">Composition</p>
-        <p>Pain noir, sauce citron &amp; ciboulette, tenders croustillants, crevettes, pomme Granny, menthe…</p>
-      </div>
-    </article>
-
-    <article class="flash">
-      <img src="img/flash/atomiq.jpg" alt="Coq Atomiq #4" loading="lazy" width="800" height="800">
-      <div class="infos">
-        <h2>Coq Atomiq #4</h2>
-        <p class="compo">Composition</p>
-        <p>Pain blanc, sauce paprika &amp; piments, tenders croustillants, chorizo, poivrons caramélisés…</p>
-      </div>
-    </article>
-
-    <article class="flash">
-      <img src="img/flash/valeska.jpg" alt="Coq Valeska #5" loading="lazy" width="800" height="800">
-      <div class="infos">
-        <h2>Coq Valeska #5</h2>
-        <p class="compo">Composition</p>
-        <p>Pain rose betterave, sauce “Full Black”, tenders maison, cheddar pimenté, coleslaw, pickles…</p>
-      </div>
-    </article>
-
-    <article class="flash">
-      <img src="img/flash/maroni.jpg" alt="Coq Maroni #6" loading="lazy" width="800" height="800">
-      <div class="infos">
-        <h2>Coq Maroni #6</h2>
-        <p class="compo">Composition</p>
-        <p>Pain blanc, pesto, tenders maison, mozzarella fondante, jambon de Parme, parmesan…</p>
-      </div>
-    </article>
-
-    <article class="flash">
-      <img src="img/flash/wayne.jpg" alt="Coq Wayne #7" loading="lazy" width="800" height="800">
-      <div class="infos">
-        <h2>Coq Wayne #7</h2>
-        <p class="compo">Composition</p>
-        <p>Pain noir, sauce “Full Black”, tenders croustillants, champignons poêlés, bacon…</p>
-      </div>
-    </article>
-
-    <article class="flash">
-      <img src="img/flash/feeling.jpg" alt="Feeling Good #8" loading="lazy" width="800" height="800">
-      <div class="infos">
-        <h2>Feeling Good #8</h2>
-        <p class="compo">Composition</p>
-        <p>Pain noir, Mayo Full Black, Tenders maison, Oignons confits &amp; caramélisés, Cheddar, Poire confite au miel &amp; poivre, Pickles de cornichons, Gouda, Salade, Tomate.</p>
-      </div>
-    </article>
-
-    <article class="flash">
-      <img src="img/flash/godfather.jpg" alt="Godfather of Soul #9" loading="lazy" width="800" height="800">
-      <div class="infos">
-        <h2>Godfather of Soul #9</h2>
-        <p class="compo">Composition</p>
-        <p>Pain noir, Sauce burger Full Black, Tenders maison, Oignons rouges, Double cheddar au poivre, Saucisse hot-dog, Chou rouge, Salade, Tomate.</p>
-      </div>
-    </article>
-
-    <article class="flash">
-      <img src="img/flash/norris.jpg" alt="Coq Norris #10" loading="lazy" width="800" height="800">
-      <div class="infos">
-        <h2>Coq Norris #10</h2>
-        <p class="compo">Composition</p>
-        <p>Pain hot-dog, Sauce BBQ, Tenders maison, Oignons frits, Double cheddar aux piments, Viande de Grison, Pickles, Salade, Tomate.</p>
-      </div>
-    </article>
-
-    <article class="flash">
-      <img src="img/flash/love.jpg" alt="Coq In Love #11" loading="lazy" width="800" height="800">
-      <div class="infos">
-        <h2>Coq In Love #11</h2>
-        <p class="compo">Composition</p>
-        <p>Pain rose à la betterave, Sauce Pink (mayo, fruits rouges, miel &amp; citron), Tenders maison, Double gouda, Confit framboise, Oignons rouges, Choux, Salade &amp; Tomate.</p>
-      </div>
-    </article>
-
-    <article class="flash">
-      <img src="img/flash/yakuza.jpg" alt="Yakuza Crispy #12" loading="lazy" width="800" height="800">
-      <div class="infos">
-        <h2>Yakuza Crispy #12</h2>
-        <p class="compo">Composition</p>
-        <p>Pain buns, mayo wasabi, tenders maison, chou rouge, double cheddar, concombre, oignons frits, avocat, salade.</p>
-      </div>
-    </article>
-
-    <article class="flash">
-      <img src="img/flash/ragnarock.jpg" alt="Coq Ragnarock #13" loading="lazy" width="800" height="800">
-      <div class="infos">
-        <h2>Coq Ragnarock #13</h2>
-        <p class="compo">Composition</p>
-        <p>Pain blanc, Sauce tartare, Tenders maison, Oignons crus, Gouda, Bacon, Pickles de cornichons, Cheddar, Saumon fumé, Algues, Zeste de citron, Salade.</p>
-      </div>
-    </article>
-
-    <article class="flash">
-      <img src="img/flash/rois.jpg" alt="Coq Des Rois #14" loading="lazy" width="800" height="800">
-      <div class="infos">
-        <h2>Coq Des Rois #14</h2>
-        <p class="compo">Composition</p>
-        <p>Pain burger brioché au beurre salé, Sauce Royale d’Armorique (miel, cidre &amp; poivre), Tenders maison, Oignons confits, Gouda, Fondue de poireaux &amp; andouille de Guémené, Tomme d’Auvergne, Salade.</p>
-      </div>
-    </article>
-
-    <article class="flash">
-      <img src="img/flash/noel.jpg" alt="Coq Noël #15" loading="lazy" width="800" height="800">
-      <div class="infos">
-        <h2>Coq Noël #15</h2>
-        <p class="compo">Composition</p>
-        <p>Pain Buns, Sauce de Noël (mayo, moutarde à l’ancienne, jus de citron, sel/poivre, cannelle), Tenders, Reblochon &amp; Cheddar, Compotée de pommes caramélisées, Bacon enrobé de sirop d’érable, Salade.</p>
-      </div>
-    </article>
-
-    <article class="flash">
-      <img src="img/flash/batay.jpg" alt="Coq Batay #16" loading="lazy" width="800" height="800">
-      <div class="infos">
-        <h2>Coq Batay #16</h2>
-        <p class="compo">Composition</p>
-        <p>Pain buns, Sauce curry gingembre maison, Tenders, Oignons, Gouda fondant, Saucisse rougail façon île intense, Tomates, Salade.</p>
-      </div>
-    </article>
-
-    <article class="flash">
-      <img src="img/flash/stranger.jpg" alt="Coq Stranger #17" loading="lazy" width="800" height="800">
-      <div class="infos">
-        <h2>Coq Stranger #17</h2>
-        <p class="compo">Composition</p>
-        <p>Sauce hamburger maison, Salade &amp; tomate, Chips de betterave, Pickles de cornichons, Mayo Espelette / paprika marbrée, Tenders maison, Oignon cru, Double cheddar, Chorizo.</p>
-      </div>
-    </article>
-
-    <article class="flash">
-      <img src="img/flash/machete.jpg" alt="Coq Machete #18" loading="lazy" width="800" height="800">
-      <div class="infos">
-        <h2>Coq Machete #18</h2>
-        <p class="compo">Composition</p>
-        <p>Pain blanc, Sauce guacamol maison, Tenders, Poivrons, Jalapeños, Nachos, Cheddar, Salade, Mayo piment d’Espelette.</p>
-      </div>
-    </article>
-
-    <article class="flash">
-      <img src="img/flash/cendre.jpg" alt="Coq Cendré #19" loading="lazy" width="800" height="800">
-      <div class="infos">
-        <h2>Coq Cendré #19</h2>
-        <p class="compo">Composition</p>
-        <p>Pain blanc, Sauce forestière maison, Tenders, Oignons, Gouda + raclette, Champignon cru, Saucisson à l’ail, Salade, Mayo Maison.</p>
-      </div>
-    </article>
-
-    <article class="flash">
-      <img src="img/flash/douille.jpg" alt="Coq Douille #20" loading="lazy" width="800" height="800">
-      <div class="infos">
-        <h2>Coq Douille #20</h2>
-        <p class="compo">Composition</p>
-        <p>Pain Buns, Compotée pomme / cannelle / miel maison, Andouille de Guémené, Tenders, Oignons confits, Double gouda, Salade, Sauce burger maison.</p>
-      </div>
-    </article>
-
-    <article class="flash">
-      <img src="img/flash/voodoo.jpg" alt="Coq Black Voodoo #21" loading="lazy" width="800" height="800">
-      <div class="infos">
-        <h2>Coq Black Voodoo #21</h2>
-        <p class="compo">Composition</p>
-        <p>Pain Noir, Sauce Zombie, Tenders, Oignons, Double Cheddar, Chorizo, Pickles Cornichons, Blue Chips, Salade, Tomate, Sauce Dracula (BBQ).</p>
-      </div>
-    </article>
-
-    <article class="flash">
-      <img src="img/flash/musclor.jpg" alt="Coq Musclor #22" loading="lazy" width="800" height="800">
-      <div class="infos">
-        <h2>Coq Musclor #22</h2>
-        <p class="compo">Composition</p>
-        <p>Pain Buns, Sauce Burger, Double Tenders, Oignons Confits, Triple Cheddar, Double Bacon, Oeufs Brouillés, Salade.</p>
-      </div>
-    </article>
-
-    <article class="flash">
-      <img src="img/flash/nanaf.jpg" alt="Coq Nanaf #23" loading="lazy" width="800" height="800">
-      <div class="infos">
-        <h2>Coq Nanaf #23</h2>
-        <p class="compo">Composition</p>
-        <p>Pain Blanc, Mayo Espelette Paprika, Tenders, Oignons Confits, Gouda, Pâté Hénaff, Cornichons, Salade et Crème de Moutarde.</p>
-      </div>
-    </article>
-
-    <article class="flash">
-      <img src="img/flash/tuche.jpg" alt="Coq Tuche #24" loading="lazy" width="800" height="800">
-      <div class="infos">
-        <h2>Coq Tuche #24</h2>
-        <p class="compo">Composition</p>
-        <p>Buns, Moutarde, Tenders, Oignons confits, Maroilles, Pickles cornichon, Frites, Salade, Tomate, Sauce BBQ, Salami.</p>
-      </div>
-    </article>
-
-    <article class="flash">
-      <img src="img/flash/pacino.jpg" alt="Coq Pacino #25" loading="lazy" width="800" height="800">
-      <div class="infos">
-        <h2>Coq Pacino #25</h2>
-        <p class="compo">Composition</p>
-        <p>Pain Blanc, Sauce Pesto Basilic, Tenders, Oignons Confits, Parmesan, Jambon de Pays, Mozzarella, Salade, Tomates.</p>
-      </div>
-    </article>
-
-    <article class="flash">
-      <img src="img/flash/penncarn.jpg" alt="Coq Penn Carn #26" loading="lazy" width="800" height="800">
-      <div class="infos">
-        <h2>Coq Penn Carn #26</h2>
-        <p class="compo">Composition</p>
-        <p>Pain Blanc, Mayo, Tenders, Lard, Gouda, Camembert, Tomate, Salade.</p>
-      </div>
-    </article>
-
-    <article class="flash">
-      <img src="img/flash/fuego.jpg" alt="Coq Fuego #27" loading="lazy" width="800" height="800">
-      <div class="infos">
-        <h2>Coq Fuego #27</h2>
-        <p class="compo">Composition</p>
-        <p>Pain Buns, Mayo, Tenders, Poivrons, Gouda, Chorizo, Cheddar, Tomate, Salade.</p>
-      </div>
-    </article>
-
+    </section>
   </main>
 
   <!-- ===== PIED DE PAGE (identique sur toutes les pages) ===== -->
