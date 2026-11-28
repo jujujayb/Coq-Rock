@@ -19,27 +19,6 @@
 </head>
 <body class="page-carte">
 
-  <!-- Icons (fries, drink, dessert, fish), used below with <use href="#..."> -->
-  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-    <symbol id="i-frites" viewBox="0 0 32 32" fill="currentColor">
-      <rect x="9" y="3" width="3" height="13" rx="1.5"/><rect x="13.5" y="1" width="3" height="15" rx="1.5"/>
-      <rect x="18" y="2" width="3" height="14" rx="1.5"/><rect x="22" y="5" width="2.6" height="11" rx="1.3"/>
-      <rect x="6.5" y="6" width="2.6" height="10" rx="1.3"/>
-      <path d="M5 13c3 2 7 2.5 11 2.5S24 15 27 13l-2.4 16c-.2 1.2-1.2 2-2.4 2H9.8c-1.2 0-2.2-.8-2.4-2z"/>
-    </symbol>
-    <symbol id="i-boisson" viewBox="0 0 32 32" fill="currentColor">
-      <path d="M16.5 9 18.8 1.5h4.2v2h-2.7L18.6 9z"/>
-      <rect x="6" y="8.5" width="20" height="4" rx="1.5"/>
-      <path d="M7.5 14h17l-2 15.5c-.2 1-1 1.5-2 1.5h-9c-1 0-1.8-.5-2-1.5z"/>
-    </symbol>
-    <symbol id="i-dessert" viewBox="0 0 32 32" fill="currentColor">
-      <circle cx="11" cy="10" r="5.5"/><circle cx="18" cy="9" r="6"/>
-      <path d="M22.5 4.5 29 1l.8 1.4-6.2 3.6z"/>
-      <path d="M4 14h24c0 5.5-4.5 9-12 9S4 19.5 4 14z"/>
-      <rect x="14.5" y="22" width="3" height="5"/><rect x="10" y="27" width="12" height="3" rx="1.5"/>
-    </symbol>
-  </svg>
-
   <!-- ===== BARRE DE MENU (reste en haut quand on scrolle) ===== -->
   <header class="topbar" id="topbar">
     <div class="container">
@@ -105,9 +84,9 @@
         </ul>
         <div class="en-menu">
           <span class="en-menu-titre">Make it a meal</span>
-          <span class="option" title="+ fries"><svg class="picto" aria-label="fries"><use href="#i-frites"/></svg> +3,50€</span>
-          <span class="option" title="+ fries + drink"><svg class="picto" aria-label="fries"><use href="#i-frites"/></svg><svg class="picto" aria-label="drink"><use href="#i-boisson"/></svg> +5,50€</span>
-          <span class="option" title="+ fries + drink + dessert"><svg class="picto" aria-label="fries"><use href="#i-frites"/></svg><svg class="picto" aria-label="drink"><use href="#i-boisson"/></svg><svg class="picto" aria-label="dessert"><use href="#i-dessert"/></svg> +8€</span>
+          <span class="option" title="+ fries"><img class="picto" src="../img/picto-frites.png" alt="fries"> +3,50€</span>
+          <span class="option" title="+ fries + drink"><img class="picto" src="../img/picto-frites.png" alt="fries"><img class="picto" src="../img/picto-boisson.png" alt="drink"> +5,50€</span>
+          <span class="option" title="+ fries + drink + dessert"><img class="picto" src="../img/picto-frites.png" alt="fries"><img class="picto" src="../img/picto-boisson.png" alt="drink"><img class="picto" src="../img/picto-dessert.png" alt="dessert"> +8€</span>
         </div>
       </div>
     </section>
@@ -127,8 +106,8 @@
       </ul>
       <div class="en-menu">
         <span class="en-menu-titre">Make it a meal</span>
-        <span class="option" title="+ drink"><svg class="picto" aria-label="drink"><use href="#i-boisson"/></svg> +2€</span>
-        <span class="option" title="+ drink + dessert"><svg class="picto" aria-label="drink"><use href="#i-boisson"/></svg><svg class="picto" aria-label="dessert"><use href="#i-dessert"/></svg> +4,50€</span>
+        <span class="option" title="+ drink"><img class="picto" src="../img/picto-boisson.png" alt="drink"> +2€</span>
+        <span class="option" title="+ drink + dessert"><img class="picto" src="../img/picto-boisson.png" alt="drink"><img class="picto" src="../img/picto-dessert.png" alt="dessert"> +4,50€</span>
       </div>
     </section>
 
@@ -151,8 +130,8 @@
       </ul>
       <div class="en-menu">
         <span class="en-menu-titre">Make it a meal</span>
-        <span class="option" title="+ drink"><svg class="picto" aria-label="drink"><use href="#i-boisson"/></svg> +2€</span>
-        <span class="option" title="+ drink + dessert"><svg class="picto" aria-label="drink"><use href="#i-boisson"/></svg><svg class="picto" aria-label="dessert"><use href="#i-dessert"/></svg> +4,50€</span>
+        <span class="option" title="+ drink"><img class="picto" src="../img/picto-boisson.png" alt="drink"> +2€</span>
+        <span class="option" title="+ drink + dessert"><img class="picto" src="../img/picto-boisson.png" alt="drink"><img class="picto" src="../img/picto-dessert.png" alt="dessert"> +4,50€</span>
       </div>
     </section>
 
@@ -192,8 +171,8 @@
         </ul>
         <div class="en-menu">
           <span class="en-menu-titre">Make it a meal</span>
-          <span class="option" title="+ drink"><svg class="picto" aria-label="drink"><use href="#i-boisson"/></svg> +2€</span>
-          <span class="option" title="+ drink + dessert"><svg class="picto" aria-label="drink"><use href="#i-boisson"/></svg><svg class="picto" aria-label="dessert"><use href="#i-dessert"/></svg> +4,50€</span>
+          <span class="option" title="+ drink"><img class="picto" src="../img/picto-boisson.png" alt="drink"> +2€</span>
+          <span class="option" title="+ drink + dessert"><img class="picto" src="../img/picto-boisson.png" alt="drink"><img class="picto" src="../img/picto-dessert.png" alt="dessert"> +4,50€</span>
         </div>
       </div>
     </section>

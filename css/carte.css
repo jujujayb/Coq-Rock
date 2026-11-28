@@ -75,9 +75,9 @@
 }
 .en-menu-titre { font-family: var(--font-gros); color: var(--rouge); font-weight: 400; font-size: 1.35rem; letter-spacing: .02em; }
 .option { display: inline-flex; align-items: center; gap: 0; white-space: nowrap; }
-.option .picto + .picto { margin-left: -3px; }   /* pictos collés entre eux */
+.option .picto + .picto { margin-left: 4px; }   /* pictos collés entre eux */
 .option .picto:last-of-type { margin-right: 8px; } /* petit espace avant le prix */
-.picto { width: 34px; height: 34px; color: #fff; flex: none; }
+.picto { height: 34px; width: auto; flex: none; }
 
 /* ---------- Bandeau tenders ---------- */
 .tenders {
@@ -150,7 +150,7 @@
   .cadre > .gros-titre { margin-left: -24px; }
   .en-menu { gap: 10px 24px; font-size: 1.15rem; }
   .en-menu-titre { flex-basis: 100%; font-size: 1.15rem; margin-bottom: -2px; }
-  .picto { width: 28px; height: 28px; }
+  .picto { height: 28px; }
   .tenders { padding: 0 16px 130px; clip-path: polygon(0 0, 100% 0, 100% 95%, 0 100%); }
   .tenders-titre { margin: 0 -6px 20px; }
   .tenders-cols { grid-template-columns: 1fr; }
