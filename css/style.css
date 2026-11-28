@@ -197,36 +197,50 @@ main > .section:last-child { padding-bottom: var(--section); }
   font-size: 1.1rem; line-height: 1; padding: 7px 10px 4px;
 }
 .flash h3 { margin: 0; font-size: 1.35rem; color: var(--blanc); }
-.flash-bas, .flash summary {
+.flash-bas {
   display: flex; align-items: center; justify-content: space-between; gap: var(--e-2);
   padding: var(--e-2);
 }
-.flash summary { cursor: pointer; list-style: none; }
-.flash summary::-webkit-details-marker { display: none; }
+.flash > img { cursor: pointer; }
 
-/* Bouton « + » qui devient « × » quand la composition est ouverte */
+/* Bouton « + » */
 .plus {
-  flex: none; position: relative; width: 36px; height: 36px;
-  border: 1px solid rgba(255,255,255,.85); transition: background .2s, border-color .2s;
+  flex: none; position: relative; width: 36px; height: 36px; padding: 0; cursor: pointer;
+  background: none; border: 1px solid rgba(255,255,255,.85); transition: background .2s, border-color .2s;
 }
 .plus::before, .plus::after {
   content: ""; position: absolute; left: 50%; top: 50%; width: 14px; height: 2px;
-  background: var(--blanc); transform: translate(-50%, -50%); transition: transform .25s;
+  background: var(--blanc); transform: translate(-50%, -50%);
 }
 .plus::after { transform: translate(-50%, -50%) rotate(90deg); }
-.flash details[open] .plus::before { transform: translate(-50%, -50%) rotate(45deg); }
-.flash details[open] .plus::after { transform: translate(-50%, -50%) rotate(135deg); }
-.flash summary:hover .plus { background: var(--orange); border-color: var(--orange); }
-.flash details[open] .plus { background: var(--orange); border-color: var(--orange); }
+.plus:hover, .plus:focus-visible { background: var(--orange); border-color: var(--orange); }
 
-/* Composition : s'affiche par-dessus la photo */
-.flash-compo {
-  position: absolute; top: 0; left: 0; right: 0; aspect-ratio: 1;
-  background: rgba(0, 0, 0, .92); padding: var(--e-3);
-  overflow-y: auto; display: flex; flex-direction: column; justify-content: center;
+/* Popin du burger */
+.popin {
+  width: min(880px, calc(100% - 2 * var(--gouttiere))); max-height: calc(100% - 2 * var(--e-3));
+  padding: 0; border: 1px solid var(--gris); background: #0d0d0d; color: var(--blanc);
+  display: none; grid-template-columns: 1fr 1fr; overflow: auto;
 }
-.flash .compo { color: var(--orange); font-weight: 700; font-size: 14px; margin: 0 0 var(--e-1); }
-.flash-compo p:last-child { margin: 0; font-size: 15px; line-height: 1.5; }
+.popin[open] { display: grid; animation: popin-entree .25s ease-out; }
+.popin::backdrop { background: rgba(0, 0, 0, .8); backdrop-filter: blur(4px); }
+@keyframes popin-entree { from { opacity: 0; transform: translateY(12px) scale(.98); } }
+.popin-photo { position: relative; }
+.popin-photo img { width: 100%; height: 100%; aspect-ratio: 1; object-fit: cover; }
+.popin-texte { padding: var(--e-5) var(--e-4) var(--e-4); align-self: center; }
+.popin-texte h2 { color: var(--blanc); font-size: clamp(1.8rem, 4vw, 2.6rem); margin-bottom: var(--e-3); }
+.popin .compo { color: var(--orange); font-weight: 700; font-size: 14px; margin: 0 0 var(--e-1); }
+.popin-compo p:last-child { margin: 0; font-size: 17px; line-height: 1.6; }
+.popin-fermer {
+  position: absolute; top: var(--e-2); right: var(--e-2); z-index: 3;
+  width: 40px; height: 40px; padding: 0; cursor: pointer;
+  background: var(--orange); border: 0;
+}
+.popin-fermer::before, .popin-fermer::after {
+  content: ""; position: absolute; left: 50%; top: 50%; width: 16px; height: 2px;
+  background: var(--blanc); transform: translate(-50%, -50%) rotate(45deg);
+}
+.popin-fermer::after { transform: translate(-50%, -50%) rotate(-45deg); }
+.popin-fermer:hover { opacity: .85; }
 
 /* Carte mystère (prochain burger) */
 .flash .mystere {
@@ -250,12 +264,12 @@ main > .section:last-child { padding-bottom: var(--section); }
   .galerie img { aspect-ratio: 4 / 3; }
   .flash-grille { grid-template-columns: repeat(2, 1fr); gap: var(--e-2); align-items: start; }
   .flash h3 { font-size: 1rem; }
-  .flash-bas, .flash summary { padding: 12px; gap: var(--e-1); }
+  .flash-bas { padding: 12px; gap: var(--e-1); }
   .plus { width: 30px; height: 30px; }
   .flash-num { top: var(--e-1); left: var(--e-1); font-size: .95rem; }
-  /* Sur mobile, la composition s'ouvre sous le nom (la photo est trop petite) */
-  .flash-compo { position: static; aspect-ratio: auto; background: none; padding: 0 12px 12px; overflow: visible; }
-  .flash-compo p:last-child { font-size: 13px; line-height: 1.45; }
+  .popin { grid-template-columns: 1fr; }
+  .popin-texte { padding: var(--e-3); }
+  .popin-compo p:last-child { font-size: 16px; }
   .flash .mystere { font-size: 5rem; }
   .hero { padding-top: var(--e-6); }
   /* Chaque ligne de l'accroche remplit toute la largeur de l'écran */
