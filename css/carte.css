@@ -159,13 +159,13 @@
   .en-menu { gap: 10px 24px; font-size: 1.15rem; }
   .en-menu-titre { flex-basis: 100%; font-size: 1.15rem; margin-bottom: -2px; }
   .picto { height: 28px; }
-  .tenders { padding: 0 16px 130px; }
+  .tenders { padding: 0 16px 150px; margin-bottom: 96px; }
   .tenders::before { clip-path: polygon(0 0, 100% 0, 100% 95%, 0 100%); }
   .tenders-titre { margin: 0 -6px 20px; font-size: 5.2vw; padding: 14px 12px 8px; }
   .tenders-cols { grid-template-columns: 1fr; }
   .menus-speciaux { grid-template-columns: 1fr; }
   .tenders-cols > div + div { border-left: 0; padding-left: 0; }
-  .tenders-coq { width: 120px; left: -14px; bottom: -24px; }
+  .tenders-coq { width: 150px; left: -16px; bottom: -46px; }
   .fish .picto-fish { width: 96px; right: 8px; top: 16px; }
   .liste .multi .prix { grid-auto-columns: 3.6rem; }
   .contenances span { width: 3.6rem; }
