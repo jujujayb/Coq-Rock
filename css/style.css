@@ -151,6 +151,7 @@ h1, h2 { color: var(--orange); font-size: clamp(2rem, 5vw, 3rem); }
 .hero .accroche { color: var(--blanc); }
 .hero .accroche span { display: inline-block; }   /* coupe proprement en 2 lignes */
 .hero .adresse { margin: 0; font-size: 17px; }
+.resto-section { padding-top: var(--e-6); }   /* Notre restaurant : plus proche de l'en-tête */
 
 .section { padding: var(--section) 0 0; }
 main > .section:last-child { padding-bottom: var(--section); }
@@ -201,7 +202,8 @@ main > .section:last-child { padding-bottom: var(--section); }
 /* ---------- Mobile ---------- */
 @media (max-width: 760px) {
   .resto { grid-template-columns: 1fr; }
-  .resto .badge { order: -1; }   /* badge animé au-dessus de « Notre restaurant » */
+  .resto .badge { order: -1; }
+  .resto-section { padding-top: var(--e-4); }   /* badge animé au-dessus de « Notre restaurant » */
   .galerie { grid-template-columns: 1fr; gap: var(--e-2); }
   .galerie img { aspect-ratio: 4 / 3; }
   .flash { grid-template-columns: 1fr; }
