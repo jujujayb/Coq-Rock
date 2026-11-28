@@ -137,7 +137,7 @@
 
     <!-- ===== TENDERS ===== -->
     <section class="bloc tenders" id="tenders">
-      <h2 class="tenders-titre">Tenders (fried chicken breast in a cornflake crust)</h2>
+      <h2 class="tenders-titre"><span>Tenders (fried chicken breast in a cornflake crust)</span></h2>
       <div class="tenders-cols">
         <div>
           <h3>À la carte</h3>
@@ -150,8 +150,8 @@
         <div>
           <h3>As a meal <small>(Mushroom sauce +2€)</small></h3>
           <ul class="liste">
-            <li><div class="ligne"><span class="nom">3 pieces + Fries + Soft drink + Sauce</span><span class="pointilles"></span><span class="prix">12€</span></div></li>
-            <li><div class="ligne"><span class="nom">6 pieces + Fries + Soft drink + Sauce</span><span class="pointilles"></span><span class="prix">17€</span></div></li>
+            <li><div class="ligne"><span class="nom">3 pieces + Fries + Drink + Sauce</span><span class="pointilles"></span><span class="prix">12€</span></div></li>
+            <li><div class="ligne"><span class="nom">6 pieces + Fries + Drink + Sauce</span><span class="pointilles"></span><span class="prix">17€</span></div></li>
           </ul>
         </div>
       </div>
@@ -312,6 +312,24 @@
       });
     }, { rootMargin: '-30% 0px -65% 0px' });
     document.querySelectorAll('.carte .bloc[id]').forEach(b => obs.observe(b));
+
+    // Titre du bandeau Tenders : le texte remplit toute la barre noire
+    const titre = document.querySelector('.tenders-titre');
+    const texte = titre.querySelector('span');
+    function ajusteTitre() {
+      texte.style.fontSize = '';
+      titre.style.whiteSpace = 'nowrap';
+      const style = getComputedStyle(titre);
+      const dispo = titre.clientWidth - parseFloat(style.paddingLeft) - parseFloat(style.paddingRight);
+      const taille = parseFloat(style.fontSize) * dispo / texte.offsetWidth;
+      if (innerWidth > 700) {
+        texte.style.fontSize = Math.min(taille * 0.97, 40) + 'px';
+      } else {
+        titre.style.whiteSpace = '';
+      }
+    }
+    document.fonts.ready.then(ajusteTitre);
+    addEventListener('resize', ajusteTitre);
   </script>
 
   <!-- ===== FOOTER (same on every page) ===== -->

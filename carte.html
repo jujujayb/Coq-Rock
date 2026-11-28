@@ -142,7 +142,7 @@
 
     <!-- ===== TENDERS ===== -->
     <section class="bloc tenders" id="tenders">
-      <h2 class="tenders-titre">Tenders (blancs de poulet frit avec panure cornflakes)</h2>
+      <h2 class="tenders-titre"><span>Tenders (blancs de poulet frit avec panure cornflakes)</span></h2>
       <div class="tenders-cols">
         <div>
           <h3>À l’unité</h3>
@@ -317,6 +317,24 @@
       });
     }, { rootMargin: '-30% 0px -65% 0px' });
     document.querySelectorAll('.carte .bloc[id]').forEach(b => obs.observe(b));
+
+    // Titre du bandeau Tenders : le texte remplit toute la barre noire
+    const titre = document.querySelector('.tenders-titre');
+    const texte = titre.querySelector('span');
+    function ajusteTitre() {
+      texte.style.fontSize = '';
+      titre.style.whiteSpace = 'nowrap';
+      const style = getComputedStyle(titre);
+      const dispo = titre.clientWidth - parseFloat(style.paddingLeft) - parseFloat(style.paddingRight);
+      const taille = parseFloat(style.fontSize) * dispo / texte.offsetWidth;
+      if (innerWidth > 700) {
+        texte.style.fontSize = Math.min(taille * 0.97, 40) + 'px';
+      } else {
+        titre.style.whiteSpace = '';
+      }
+    }
+    document.fonts.ready.then(ajusteTitre);
+    addEventListener('resize', ajusteTitre);
   </script>
 
   <!-- ===== PIED DE PAGE (identique sur toutes les pages) ===== -->
