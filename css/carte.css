@@ -27,11 +27,11 @@
 .carte-nav a {
   flex: none;
   font-family: var(--font-gros); font-size: 1rem; letter-spacing: .03em;
-  color: var(--creme); text-decoration: none;
-  border: 2px solid var(--rouge); padding: 6px 14px 3px;
-  transition: background .2s, color .2s;
+  color: #fff; text-decoration: none;
+  border: 2px solid #fff; padding: 6px 14px 3px;
+  transition: background .2s, color .2s, border-color .2s;
 }
-.carte-nav a:hover, .carte-nav a.actif { background: var(--rouge); color: #000; opacity: 1; }
+.carte-nav a:hover, .carte-nav a.actif { background: var(--rouge); border-color: var(--rouge); color: #000; opacity: 1; }
 
 /* ---------- Gros titres ---------- */
 .gros-titre {
