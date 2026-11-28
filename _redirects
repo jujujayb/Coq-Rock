@@ -1,0 +1,6 @@
+# Redirections des anciennes adresses WordPress vers les nouvelles pages
+/carte/            /carte.html            301
+/carte             /carte.html            301
+/flash-burgers/    /flash-burgers.html    301
+/flash-burgers     /flash-burgers.html    301
+/accueil/          /                      301
