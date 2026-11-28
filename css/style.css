@@ -250,6 +250,43 @@ main > .section:last-child { padding-bottom: var(--section); }
   background: repeating-linear-gradient(45deg, #111 0 14px, #161616 14px 28px);
 }
 
+/* Slider saison 2 : 2 cartes visibles, photos portrait, fondu noir sur les bords */
+.slider { position: relative; }
+.slider-piste {
+  display: flex; gap: var(--e-3); overflow-x: auto; scroll-snap-type: x mandatory;
+  scroll-behavior: smooth; scrollbar-width: none;
+}
+.slider-piste::-webkit-scrollbar { display: none; }
+.slider .flash { flex: 0 0 calc((100% - var(--e-3)) / 2); scroll-snap-align: start; }
+.slider .flash > img, .slider .flash .mystere { aspect-ratio: 4 / 5; }
+.slider::before, .slider::after {
+  content: ""; position: absolute; top: 0; bottom: 0; width: 120px; z-index: 3;
+  pointer-events: none; opacity: 0; transition: opacity .3s;
+}
+.slider::before { left: 0; background: linear-gradient(to right, var(--noir), transparent); }
+.slider::after { right: 0; background: linear-gradient(to left, var(--noir), transparent); }
+.slider.peut-prec::before, .slider.peut-suiv::after { opacity: 1; }
+.slider-fleche {
+  position: absolute; top: 40%; z-index: 4; width: 48px; height: 48px; padding: 0; cursor: pointer;
+  background: var(--orange); border: 0; display: none;
+}
+.slider-fleche::before {
+  content: ""; position: absolute; left: 50%; top: 50%; width: 12px; height: 12px;
+  border: solid var(--blanc); border-width: 0 2px 2px 0;
+}
+.slider-fleche.prec { left: var(--e-2); }
+.slider-fleche.prec::before { transform: translate(-30%, -50%) rotate(135deg); }
+.slider-fleche.suiv { right: var(--e-2); }
+.slider-fleche.suiv::before { transform: translate(-70%, -50%) rotate(-45deg); }
+.slider.peut-prec .prec, .slider.peut-suiv .suiv { display: block; }
+.slider-fleche:hover { opacity: .85; }
+@media (max-width: 760px) {
+  .slider-piste { gap: var(--e-2); }
+  .slider .flash { flex-basis: 80%; }
+  .slider::before, .slider::after { width: 48px; }
+  .slider-fleche { display: none !important; }
+}
+
 /* ---------- Qualité ---------- */
 /* La photo prend exactement la hauteur du texte à côté (recadrée en « cover ») */
 .qualite-une { display: grid; grid-template-columns: 1fr 1fr; gap: var(--e-5); align-items: stretch; }
