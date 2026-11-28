@@ -40,17 +40,18 @@
     <!-- =====================================================
          NOUVEAU FLASH BURGER (saison 2) :
          1. mets la photo (carrée, ~800px, .jpg) dans img/flash/
-         2. dans « Saison 2 », remplace la carte mystère par une carte
-            <article class="flash">…</article> copiée de la saison 1
+         2. dans « Saison 2 », ajoute une carte <article class="flash">…</article>
+            (photo PORTRAIT 800x1000) avant la carte mystère
          3. change la photo, le numéro, le nom et la composition
          ===================================================== -->
 
-    <!-- ===== SAISON 2 ===== -->
+    <!-- ===== SAISON 2 (slider, photos portrait 4:5) ===== -->
     <section class="saison">
       <h2>Saison 2</h2>
-      <div class="flash-grille">
+      <div class="slider">
+        <div class="slider-piste">
         <article class="flash">
-          <img src="img/flash/nosferatu.jpg" alt="Coq Nosferatu" loading="lazy" width="800" height="800">
+          <img src="img/flash/nosferatu-portrait.jpg" alt="Coq Nosferatu" loading="lazy" width="800" height="1000">
           <span class="flash-num">#1</span>
           <div class="flash-bas"><h3>Coq Nosferatu</h3><button class="plus" type="button" aria-label="Voir la composition"></button></div>
           <div class="flash-compo" hidden>
@@ -58,6 +59,14 @@
               <p>Pain noir spécial Halloween, Tenders de poulet maison, Double cheddar fondant, Oignon rouge cru, Chou rouge, Tomate, Salade, Compotée de fruits rouges, Sauce mayo, paprika &amp; piment d’Espelette.</p>
           </div>
         </article>
+        <article class="flash flash-mystere">
+          <div class="mystere" aria-hidden="true">?</div>
+          <span class="flash-num">#2</span>
+          <div class="flash-bas"><h3>Bientôt…</h3></div>
+        </article>
+        </div>
+        <button class="slider-fleche prec" type="button" aria-label="Précédent"></button>
+        <button class="slider-fleche suiv" type="button" aria-label="Suivant"></button>
       </div>
     </section>
 
