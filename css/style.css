@@ -184,6 +184,7 @@ main > .section:last-child { padding-bottom: var(--section); }
 .etoiles { color: #fcb900; letter-spacing: 2px; }
 
 /* ---------- Flash burgers ---------- */
+.titre-blanc { color: var(--blanc); }
 .intro-page { margin-bottom: var(--e-5); max-width: 760px; }
 .saison + .saison { margin-top: var(--e-7); }
 .saison h2 { margin-bottom: var(--e-4); }
