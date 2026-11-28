@@ -74,7 +74,9 @@
   margin-top: 26px; color: var(--creme); font-weight: 700; font-size: 1.35rem;
 }
 .en-menu-titre { font-family: var(--font-gros); color: var(--rouge); font-weight: 400; font-size: 1.35rem; letter-spacing: .02em; }
-.option { display: inline-flex; align-items: center; gap: 8px; white-space: nowrap; }
+.option { display: inline-flex; align-items: center; gap: 0; white-space: nowrap; }
+.option .picto + .picto { margin-left: -3px; }   /* pictos collés entre eux */
+.option .picto:last-of-type { margin-right: 8px; } /* petit espace avant le prix */
 .picto { width: 34px; height: 34px; color: #fff; flex: none; }
 
 /* ---------- Bandeau tenders ---------- */
