@@ -2,7 +2,7 @@
    Coq Rock – style de la page CARTE (inspiré du menu imprimé)
    ========================================================= */
 .page-carte {
-  --fond: #0b1016;      /* bleu nuit du menu papier */
+  --fond: #000;         /* noir pur, comme le reste du site */
   --rouge: #dd5835;     /* même orange que le reste du site */
   --creme: #f6e6ae;     /* noms des plats et prix */
   --font-gros: "Luckiest Guy", cursive;
@@ -18,7 +18,7 @@
   position: sticky; top: 68px; z-index: 40;  /* juste sous la barre de menu */
   display: flex; gap: 8px; justify-content: center;
   padding: 12px 16px; margin: 8px 0 48px;
-  background: rgba(11, 16, 22, .92);
+  background: rgba(0, 0, 0, .92);
   backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
   border-bottom: 1px solid rgba(255,255,255,.08);
   overflow-x: auto; scrollbar-width: none;
