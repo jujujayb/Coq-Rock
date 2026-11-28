@@ -305,6 +305,9 @@ main > .section:last-child { padding-bottom: var(--section); }
 .site-footer p { margin: 0; font-size: 17px; }
 .site-footer .ferme { color: var(--orange); margin-top: var(--e-1); }
 .site-footer .reseaux { margin-top: var(--e-3); font-size: 15px; }
+.site-footer .reseaux-icones { margin-top: var(--e-2); }
+.site-footer .insta { display: inline-flex; color: var(--blanc); transition: color .2s; }
+.site-footer .insta:hover { color: var(--orange); opacity: 1; }
 
 /* ---------- Mobile ---------- */
 @media (max-width: 760px) {
