@@ -141,21 +141,28 @@ h1, h2 { color: var(--orange); font-size: clamp(2rem, 5vw, 3rem); }
 }
 
 /* ---------- Accueil ---------- */
-.fond-tache { background: url("../img/background.png") center top / cover no-repeat; }
-.hero { padding: var(--e-6) 0 0; text-align: center; }
-.hero .logo-principal { width: min(340px, 80%); margin: 0 auto var(--e-5); }
+/* Les taches du logo, affichées en entier sur toute la largeur (sans être coupées en hauteur) */
+.fond-tache { background: url("../img/taches.png") center top / 100% auto no-repeat; }
+.hero { padding: var(--e-7) 0 var(--e-2); text-align: center; }
 .hero .accroche {
   font-family: var(--titre); font-weight: 400; text-transform: uppercase;
-  font-size: clamp(1.1rem, 2.8vw, 1.9rem); line-height: 1.2; margin: 0 0 var(--e-1); letter-spacing: .03em;
+  font-size: clamp(2rem, 5.6vw, 4.2rem); line-height: 1.05; margin: 0 0 var(--e-3); letter-spacing: .02em;
 }
-.hero .adresse { margin: 0; }
+.hero .accroche { color: var(--blanc); }
+.hero .accroche span { display: inline-block; }   /* coupe proprement en 2 lignes */
+.hero .adresse { margin: 0; font-size: 17px; }
 
 .section { padding: var(--section) 0 0; }
 main > .section:last-child { padding-bottom: var(--section); }
 
 .resto { display: grid; grid-template-columns: 2fr 1fr; gap: var(--e-5); align-items: center; }
 .resto p:last-child { margin-bottom: 0; }
-.resto .badge { max-width: 280px; margin: 0 auto; }
+/* Badge : deux images superposées, l'anneau de texte tourne lentement */
+.badge { position: relative; width: 100%; max-width: 300px; aspect-ratio: 1105 / 1091; margin: 0 auto; }
+.badge img { position: absolute; inset: 0; width: 100%; height: 100%; }
+.badge-texte { animation: tourne 30s linear infinite; }
+@keyframes tourne { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .badge-texte { animation: none; } }
 
 .galerie { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--e-3); margin-top: var(--e-5); }
 .galerie img { aspect-ratio: 3 / 4; object-fit: cover; width: 100%; }
@@ -199,5 +206,7 @@ main > .section:last-child { padding-bottom: var(--section); }
   .galerie img { aspect-ratio: 4 / 3; }
   .flash { grid-template-columns: 1fr; }
   .flash .infos { padding: var(--e-3); }
-  .hero { padding-top: var(--e-5); }
+  .hero { padding-top: var(--e-6); }
+  .hero .accroche { font-size: 7.4vw; }
+  .hero .accroche span { display: block; }
 }
