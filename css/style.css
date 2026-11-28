@@ -303,6 +303,7 @@ main > .section:last-child { padding-bottom: var(--section); }
 .site-footer { border-top: 1px solid var(--gris); padding: var(--e-6) 0; text-align: center; }
 .site-footer .logo-principal { width: 220px; margin: 0 auto var(--e-3); }
 .site-footer p { margin: 0; font-size: 17px; }
+.site-footer .ferme { color: var(--orange); margin-top: var(--e-1); }
 .site-footer .reseaux { margin-top: var(--e-3); font-size: 15px; }
 
 /* ---------- Mobile ---------- */
