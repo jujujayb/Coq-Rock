@@ -203,12 +203,16 @@ main > .section:last-child { padding-bottom: var(--section); }
 @media (max-width: 760px) {
   .resto { grid-template-columns: 1fr; }
   .resto .badge { order: -1; }
-  .resto-section { padding-top: var(--e-4); }   /* badge animé au-dessus de « Notre restaurant » */
+  .resto-section { padding-top: var(--e-3); }   /* badge animé au-dessus de « Notre restaurant » */
   .galerie { grid-template-columns: 1fr; gap: var(--e-2); }
   .galerie img { aspect-ratio: 4 / 3; }
   .flash { grid-template-columns: 1fr; }
   .flash .infos { padding: var(--e-3); }
   .hero { padding-top: var(--e-6); }
-  .hero .accroche { font-size: 7.4vw; }
+  /* Chaque ligne de l'accroche remplit toute la largeur de l'écran */
+  .hero .accroche { margin-bottom: var(--e-2); line-height: 1; }
   .hero .accroche span { display: block; }
+  .hero .accroche span:first-child { font-size: calc((100vw - 2 * var(--gouttiere)) * .112); }
+  .hero .accroche span:last-child { font-size: calc((100vw - 2 * var(--gouttiere)) * .081); margin-top: 4px; }
+  .hero { padding-bottom: 0; }
 }
