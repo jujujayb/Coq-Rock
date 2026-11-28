@@ -8,6 +8,7 @@ Site statique (HTML + CSS, sans WordPress, sans base de données) de **coqrock.f
 |---|---|
 | `index.html` | Page d'accueil (présentation, photos, avis) |
 | `carte.html` | La carte : plats, boissons, menus et prix |
+| `qualite.html` | La page Qualité : fait maison, frites de la Ferme de Kerveloy |
 | `flash-burgers.html` | L'historique des Flash Burgers |
 | `css/style.css` | Le style général (couleurs, polices, mise en page) |
 | `js/topbar.js` | La barre de menu du haut (scroll + menu burger sur mobile), commune à toutes les pages |
