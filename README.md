@@ -11,6 +11,8 @@ Site statique (HTML + CSS, sans WordPress, sans base de données) de **coqrock.f
 | `flash-burgers.html` | L'historique des Flash Burgers |
 | `css/style.css` | Tout le style (couleurs, polices, mise en page) |
 | `img/` | Logos et photos (`img/flash/` = photos des flash burgers) |
+| `404.html` | Page affichée quand une adresse n'existe pas |
+| `_redirects` | Redirige les anciennes adresses WordPress vers les nouvelles pages |
 
 ## Faire une modif
 
@@ -25,6 +27,4 @@ Tu peux aussi modifier directement sur github.com (icône crayon sur un fichier 
 
 ## Mise en ligne
 
-Le site peut être hébergé gratuitement et se met à jour tout seul à chaque modif poussée sur GitHub :
-GitHub Pages, Netlify ou Cloudflare Pages. Ensuite, il suffit de faire pointer le domaine `coqrock.fr`
-(chez Ionos, dans les réglages DNS) vers l'hébergeur choisi.
+Le site est hébergé sur **Netlify** (projet `coq-rock`) et se met à jour tout seul à chaque modif sur la branche `main`.
