@@ -191,7 +191,7 @@ main > .section:last-child { padding-bottom: var(--section); }
   background: var(--orange); color: var(--noir); font-family: var(--titre);
   font-size: 1.1rem; line-height: 1; padding: 7px 10px 4px;
 }
-.flash h3 { margin: 0; font-size: 1.35rem; color: var(--blanc); }
+.flash h3 { margin: 0; font-size: 1.35rem; color: var(--blanc); line-height: 1; position: relative; top: .14em; }  /* Luckiest Guy est dessinée haut : on la recentre sur le + */
 .flash-bas {
   display: flex; align-items: center; justify-content: space-between; gap: var(--e-2);
   padding: var(--e-2);
