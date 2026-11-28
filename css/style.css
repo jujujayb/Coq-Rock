@@ -264,7 +264,9 @@ main > .section:last-child { padding-bottom: var(--section); }
 @media (max-width: 1000px) { .qualite-points { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 760px) {
   .qualite-une { grid-template-columns: 1fr; gap: var(--e-4); }
-  .qualite-photo { min-height: 0; aspect-ratio: 4 / 3; }
+  /* Mobile : photo normale (pas en absolu), recadrée en 4/3 — fiable sur Safari iPhone */
+  .qualite-photo { min-height: 0; }
+  .qualite-photo img { position: static; height: auto; aspect-ratio: 4 / 3; }
   .qualite-points { grid-template-columns: 1fr; gap: var(--e-2); margin-top: var(--e-5); }
 }
 
