@@ -41,7 +41,7 @@
          NOUVEAU FLASH BURGER (saison 2) :
          1. mets la photo (carrée, ~800px, .jpg) dans img/flash/
          2. dans « Saison 2 », ajoute une carte <article class="flash">…</article>
-            (photo PORTRAIT 800x1000) avant la carte mystère.
+            (photo PORTRAIT 800x1000) EN PREMIER dans le slider (le plus récent d'abord).
             Optionnel : data-photo="img/flash/xxx.jpg" sur <article> = autre photo
             (celle du burger) affichée dans la popin
          3. change la photo, le numéro, le nom et la composition
@@ -52,22 +52,13 @@
       <h2>Saison 2</h2>
       <div class="slider">
         <div class="slider-piste">
-        <article class="flash">
-          <img src="img/flash/nosferatu-portrait.jpg" alt="Coq Nosferatu" loading="lazy" width="800" height="1000">
-          <span class="flash-num">#1</span>
-          <div class="flash-bas"><h3>Coq Nosferatu</h3><button class="plus" type="button" aria-label="Voir la composition"></button></div>
+        <article class="flash" data-photo="img/flash/coq-stark-burger.jpg">
+          <img src="img/flash/coq-stark-portrait.jpg" alt="Coq Stark" loading="lazy" width="800" height="1000">
+          <span class="flash-num">#4</span>
+          <div class="flash-bas"><h3>Coq Stark</h3><button class="plus" type="button" aria-label="Voir la composition"></button></div>
           <div class="flash-compo" hidden>
               <p class="compo">Composition</p>
-              <p>Pain noir spécial Halloween, Tenders de poulet maison, Double cheddar fondant, Oignon rouge cru, Chou rouge, Tomate, Salade, Compotée de fruits rouges, Sauce mayo, paprika &amp; piment d’Espelette.</p>
-          </div>
-        </article>
-        <article class="flash">
-          <img src="img/flash/coq-bros-portrait.jpg" alt="Coq Bros" loading="lazy" width="800" height="1000">
-          <span class="flash-num">#2</span>
-          <div class="flash-bas"><h3>Coq Bros</h3><button class="plus" type="button" aria-label="Voir la composition"></button></div>
-          <div class="flash-compo" hidden>
-              <p class="compo">Composition</p>
-              <p>Pain rose, Sauce tomate maison (oignon, ail, basilic), Tenders maison, Oignons confits, Gouda &amp; mozzarella, Coppa, Champignons crus, Salade &amp; tomate.</p>
+              <p>Pain jaune &amp; rouge, Sauce Stark, Tenders maison, Oignons caramélisés, Double bacon grillé, Pickles de concombre, Cheddar piment, Salade.</p>
           </div>
         </article>
         <article class="flash" data-photo="img/flash/flash-3-burger.jpg">
@@ -79,13 +70,22 @@
               <p>Recette bientôt dévoilée…</p>
           </div>
         </article>
-        <article class="flash" data-photo="img/flash/coq-stark-burger.jpg">
-          <img src="img/flash/coq-stark-portrait.jpg" alt="Coq Stark" loading="lazy" width="800" height="1000">
-          <span class="flash-num">#4</span>
-          <div class="flash-bas"><h3>Coq Stark</h3><button class="plus" type="button" aria-label="Voir la composition"></button></div>
+        <article class="flash">
+          <img src="img/flash/coq-bros-portrait.jpg" alt="Coq Bros" loading="lazy" width="800" height="1000">
+          <span class="flash-num">#2</span>
+          <div class="flash-bas"><h3>Coq Bros</h3><button class="plus" type="button" aria-label="Voir la composition"></button></div>
           <div class="flash-compo" hidden>
               <p class="compo">Composition</p>
-              <p>Pain jaune &amp; rouge, Sauce Stark, Tenders maison, Oignons caramélisés, Double bacon grillé, Pickles de concombre, Cheddar piment, Salade.</p>
+              <p>Pain rose, Sauce tomate maison (oignon, ail, basilic), Tenders maison, Oignons confits, Gouda &amp; mozzarella, Coppa, Champignons crus, Salade &amp; tomate.</p>
+          </div>
+        </article>
+        <article class="flash">
+          <img src="img/flash/nosferatu-portrait.jpg" alt="Coq Nosferatu" loading="lazy" width="800" height="1000">
+          <span class="flash-num">#1</span>
+          <div class="flash-bas"><h3>Coq Nosferatu</h3><button class="plus" type="button" aria-label="Voir la composition"></button></div>
+          <div class="flash-compo" hidden>
+              <p class="compo">Composition</p>
+              <p>Pain noir spécial Halloween, Tenders de poulet maison, Double cheddar fondant, Oignon rouge cru, Chou rouge, Tomate, Salade, Compotée de fruits rouges, Sauce mayo, paprika &amp; piment d’Espelette.</p>
           </div>
         </article>
         <article class="flash flash-mystere">

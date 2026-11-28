@@ -265,7 +265,8 @@ main > .section:last-child { padding-bottom: var(--section); }
 }
 .slider::before { left: 0; background: linear-gradient(to right, var(--noir), transparent); }
 .slider::after { right: 0; background: linear-gradient(to left, var(--noir), transparent); }
-.slider.peut-prec::before, .slider.peut-suiv::after { opacity: 1; }
+/* Fondu noir sur les bords : seulement sur mobile */
+@media (max-width: 760px) { .slider.peut-prec::before, .slider.peut-suiv::after { opacity: 1; } }
 .slider-fleche {
   position: absolute; top: 40%; z-index: 4; width: 48px; height: 48px; padding: 0; cursor: pointer;
   background: var(--orange); border: 0; display: none;
