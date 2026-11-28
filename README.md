@@ -15,7 +15,8 @@ Site statique (HTML + CSS, sans WordPress, sans base de données) de **coqrock.f
 | `en/` | La version anglaise : `en/index.html`, `en/menu.html`, `en/flash-burgers.html` |
 | `img/` | Logos et photos (`img/flash/` = photos des flash burgers) |
 | `404.html` | Page affichée quand une adresse n'existe pas |
-| `_redirects` | Redirige les anciennes adresses WordPress vers les nouvelles pages |
+| `carte/`, `flash-burgers/`, `accueil/` | Redirigent les anciennes adresses WordPress (et le QR code `/carte/` des cartes imprimées : carte anglaise si le téléphone est en anglais) |
+| `CNAME`, `.nojekyll` | Réglages GitHub Pages (nom de domaine, publication telle quelle) |
 
 ## Faire une modif
 
@@ -31,4 +32,5 @@ Tu peux aussi modifier directement sur github.com (icône crayon sur un fichier 
 
 ## Mise en ligne
 
-Le site est hébergé sur **Netlify** (projet `coq-rock`) et se met à jour tout seul à chaque modif sur la branche `main`.
+Le site est hébergé gratuitement sur **GitHub Pages**, directement depuis la branche `main` de ce dépôt.
+Chaque modif sur `main` est en ligne sur https://coqrock.fr en 1 à 2 minutes.
