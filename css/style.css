@@ -257,7 +257,7 @@ main > .section:last-child { padding-bottom: var(--section); }
   scroll-behavior: smooth; scrollbar-width: none;
 }
 .slider-piste::-webkit-scrollbar { display: none; }
-.slider .flash { flex: 0 0 calc((100% - var(--e-3)) / 2); scroll-snap-align: start; }
+.slider .flash { flex: 0 0 calc((100% - 2 * var(--e-3)) / 3); scroll-snap-align: start; }   /* 3 visibles sur ordi */
 .slider .flash > img, .slider .flash .mystere { aspect-ratio: 4 / 5; }
 .slider-fleche {
   position: absolute; top: 40%; z-index: 4; width: 48px; height: 48px; padding: 0; cursor: pointer;
