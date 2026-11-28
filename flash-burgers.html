@@ -41,7 +41,9 @@
          NOUVEAU FLASH BURGER (saison 2) :
          1. mets la photo (carrée, ~800px, .jpg) dans img/flash/
          2. dans « Saison 2 », ajoute une carte <article class="flash">…</article>
-            (photo PORTRAIT 800x1000) avant la carte mystère
+            (photo PORTRAIT 800x1000) avant la carte mystère.
+            Optionnel : data-photo="img/flash/xxx.jpg" sur <article> = autre photo
+            (celle du burger) affichée dans la popin
          3. change la photo, le numéro, le nom et la composition
          ===================================================== -->
 
@@ -68,9 +70,27 @@
               <p>Pain rose, Sauce tomate maison (oignon, ail, basilic), Tenders maison, Oignons confits, Gouda &amp; mozzarella, Coppa, Champignons crus, Salade &amp; tomate.</p>
           </div>
         </article>
+        <article class="flash" data-photo="img/flash/flash-3-burger.jpg">
+          <img src="img/flash/flash-3-portrait.jpg" alt="Flash burger #3" loading="lazy" width="800" height="1000">
+          <span class="flash-num">#3</span>
+          <div class="flash-bas"><h3>Flash #3</h3><button class="plus" type="button" aria-label="Voir la composition"></button></div>
+          <div class="flash-compo" hidden>
+              <p class="compo">Composition</p>
+              <p>Recette bientôt dévoilée…</p>
+          </div>
+        </article>
+        <article class="flash" data-photo="img/flash/coq-stark-burger.jpg">
+          <img src="img/flash/coq-stark-portrait.jpg" alt="Coq Stark" loading="lazy" width="800" height="1000">
+          <span class="flash-num">#4</span>
+          <div class="flash-bas"><h3>Coq Stark</h3><button class="plus" type="button" aria-label="Voir la composition"></button></div>
+          <div class="flash-compo" hidden>
+              <p class="compo">Composition</p>
+              <p>Pain jaune &amp; rouge, Sauce Stark, Tenders maison, Oignons caramélisés, Double bacon grillé, Pickles de concombre, Cheddar piment, Salade.</p>
+          </div>
+        </article>
         <article class="flash flash-mystere">
           <div class="mystere" aria-hidden="true">?</div>
-          <span class="flash-num">#3</span>
+          <span class="flash-num">#5</span>
           <div class="flash-bas"><h3>Bientôt…</h3></div>
         </article>
         </div>
