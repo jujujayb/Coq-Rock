@@ -80,21 +80,26 @@
 .picto { height: 34px; width: auto; flex: none; }
 
 /* ---------- Bandeau tenders ---------- */
+/* Le fond orange est sur ::before pour que le coq puisse déborder du bloc */
 .tenders {
-  position: relative; color: var(--creme);
+  position: relative; isolation: isolate; color: var(--creme);
+  padding: 0 32px 90px 190px;
+}
+.tenders::before {
+  content: ""; position: absolute; inset: 0; z-index: -1;
   background-color: var(--rouge);
   background-image: radial-gradient(rgba(0,0,0,.09) 2px, transparent 2.5px);
   background-size: 14px 14px;
   clip-path: polygon(0 0, 100% 0, 100% 86%, 0 100%);
-  padding: 0 32px 90px 190px;
 }
 .tenders-titre {
   font-family: var(--font-gros); font-weight: 400; color: #fff; text-transform: uppercase;
-  background: #000; margin: 0 -10px 30px -170px; padding: 18px 24px 12px;
+  background: #000; margin: 0 -10px 30px -170px; padding: 16px 20px 10px;
   font-size: clamp(1rem, 2.4vw, 1.45rem); letter-spacing: .02em; text-align: center;
-  clip-path: polygon(0 12%, 100% 0, 98% 100%, 2% 92%);
+  line-height: 1.15; clip-path: polygon(0 12%, 100% 0, 98% 100%, 2% 92%);
   position: relative; top: 26px;
 }
+.tenders-titre span { display: inline-block; }   /* taille ajustée en JS pour remplir la barre */
 .tenders-cols { display: grid; grid-template-columns: .85fr 1.6fr; gap: 0 28px; }
 .tenders-cols > div + div { border-left: 2px solid rgba(255,255,255,.35); padding-left: 28px; }
 .tenders h3 {
@@ -106,7 +111,7 @@
 .tenders .liste li { margin-bottom: 10px; }
 .tenders .nom, .tenders .prix { font-size: 1.1rem; }
 .tenders-coq {
-  position: absolute; left: -10px; bottom: 0; width: 190px;
+  position: absolute; left: -48px; bottom: -34px; width: 215px;
 }
 
 /* ---------- Fish & chips ---------- */
@@ -154,12 +159,13 @@
   .en-menu { gap: 10px 24px; font-size: 1.15rem; }
   .en-menu-titre { flex-basis: 100%; font-size: 1.15rem; margin-bottom: -2px; }
   .picto { height: 28px; }
-  .tenders { padding: 0 16px 130px; clip-path: polygon(0 0, 100% 0, 100% 95%, 0 100%); }
-  .tenders-titre { margin: 0 -6px 20px; }
+  .tenders { padding: 0 16px 130px; }
+  .tenders::before { clip-path: polygon(0 0, 100% 0, 100% 95%, 0 100%); }
+  .tenders-titre { margin: 0 -6px 20px; font-size: 5.2vw; padding: 14px 12px 8px; }
   .tenders-cols { grid-template-columns: 1fr; }
   .menus-speciaux { grid-template-columns: 1fr; }
   .tenders-cols > div + div { border-left: 0; padding-left: 0; }
-  .tenders-coq { width: 105px; left: -4px; }
+  .tenders-coq { width: 120px; left: -14px; bottom: -24px; }
   .fish .picto-fish { width: 96px; right: 8px; top: 16px; }
   .liste .multi .prix { grid-auto-columns: 3.6rem; }
   .contenances span { width: 3.6rem; }
