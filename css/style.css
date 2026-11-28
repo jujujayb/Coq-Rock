@@ -98,9 +98,9 @@ h1, h2 { color: var(--orange); font-size: clamp(2rem, 5vw, 3rem); }
 .topnav a:not(.lang):not(.cta):hover::after, .topnav a.actif::after { transform: scaleX(1); }
 .topnav .cta {
   background: var(--orange); color: var(--blanc); font-weight: 700;
-  padding: var(--e-1) var(--e-2); transition: transform .2s, box-shadow .2s;
+  padding: var(--e-1) var(--e-2);
 }
-.topnav .cta:hover { color: var(--blanc); transform: translateY(-1px); box-shadow: 0 6px 18px rgba(221, 88, 53, .45); }
+.topnav .cta:hover { color: var(--blanc); opacity: .85; }   /* même survol que les autres boutons */
 .burger { display: none; background: none; border: 0; width: 44px; height: 44px; cursor: pointer; padding: 10px; margin-right: -10px; }
 .burger span, .burger span::before, .burger span::after {
   display: block; height: 2px; width: 24px; background: var(--blanc); border-radius: 2px;

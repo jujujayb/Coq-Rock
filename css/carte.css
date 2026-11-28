@@ -50,14 +50,14 @@
 
 .gros-titre {
   font-family: var(--font-gros); font-weight: 400; text-transform: uppercase;
-  color: var(--rouge); font-size: clamp(2.6rem, 8vw, 4.4rem);
+  color: var(--rouge); font-size: clamp(2.2rem, 5.5vw, 3.2rem);
   line-height: 1; letter-spacing: .01em; margin: 0 0 var(--e-4);
 }
 .gros-titre small { font-size: .32em; margin-left: var(--e-2); letter-spacing: .02em; white-space: nowrap; }
 
 /* Cadre orange (burgers, fish & chips) */
 .cadre { border: 2px solid var(--rouge); padding: 0 var(--e-4) var(--e-4); }
-#burgers .cadre { margin-top: calc(.55 * clamp(2.6rem, 8vw, 4.4rem)); }  /* place pour le titre posé sur le trait */
+#burgers .cadre { margin-top: calc(.55 * clamp(2.2rem, 5.5vw, 3.2rem)); }  /* place pour le titre posé sur le trait */
 /* Le titre est posé sur le trait du haut, aligné sur le bord gauche du cadre */
 .cadre > .gros-titre {
   display: inline-block; background: var(--fond);
