@@ -51,6 +51,7 @@ h2 { font-size: clamp(1.4rem, 3vw, 2rem); }
 .nav { display: flex; gap: 22px; flex-wrap: wrap; }
 .nav a { color: var(--blanc); text-decoration: none; font-size: 14px; }
 .nav a:hover, .nav a.actif { color: var(--orange); opacity: 1; }
+.nav a.lang { border: 1px solid currentColor; border-radius: 3px; padding: 0 7px; font-weight: 700; font-size: 12px; line-height: 20px; }
 
 /* ---------- Accueil ---------- */
 .fond-tache {

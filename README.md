@@ -11,6 +11,7 @@ Site statique (HTML + CSS, sans WordPress, sans base de données) de **coqrock.f
 | `flash-burgers.html` | L'historique des Flash Burgers |
 | `css/style.css` | Le style général (couleurs, polices, mise en page) |
 | `css/carte.css` | Le style de la page carte (look du menu imprimé) |
+| `en/` | La version anglaise : `en/index.html`, `en/menu.html`, `en/flash-burgers.html` |
 | `img/` | Logos et photos (`img/flash/` = photos des flash burgers) |
 | `404.html` | Page affichée quand une adresse n'existe pas |
 | `_redirects` | Redirige les anciennes adresses WordPress vers les nouvelles pages |
@@ -18,6 +19,7 @@ Site statique (HTML + CSS, sans WordPress, sans base de données) de **coqrock.f
 ## Faire une modif
 
 - **Changer un prix ou un plat** → ouvre `carte.html`, cherche le nom du plat, modifie le texte.
+- ⚠️ **Version anglaise** → chaque modif de prix, de plat, d'horaires ou de flash burger doit aussi être faite dans le fichier anglais correspondant (`en/menu.html`, `en/flash-burgers.html`, pied de page des pages `en/`).
 - **Ajouter un Flash Burger** → mets la photo (carrée, ~800px, en `.jpg`) dans `img/flash/`, puis dans `flash-burgers.html` copie un bloc `<article class="flash">…</article>` et adapte-le.
 - **Changer les horaires** → ils sont dans le pied de page de **chacune des 3 pages** (cherche « Mardi au Jeudi »).
 - **Changer la couleur orange** → en haut de `css/style.css`, variable `--orange`.
