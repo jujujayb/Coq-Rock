@@ -6,7 +6,7 @@
   --rouge: #dd5835;     /* même orange que le reste du site */
   --creme: #f6e6ae;     /* noms des plats et prix */
   --font-gros: "Luckiest Guy", cursive;
-  --font-menu: "Montserrat", sans-serif;
+  --font-menu: "Open Sans", sans-serif;
   background: var(--fond);
   font-family: var(--font-menu);
 }
@@ -26,9 +26,9 @@
 .carte-nav::-webkit-scrollbar { display: none; }
 .carte-nav a {
   flex: none;
-  font-family: var(--font-gros); font-size: 1rem; letter-spacing: .03em;
+  font-family: var(--font-menu); font-weight: 700; text-transform: uppercase; font-size: .85rem; letter-spacing: .04em;
   color: #fff; text-decoration: none;
-  border: 2px solid #fff; padding: 6px 14px 3px;
+  border: 2px solid #fff; padding: 6px 14px;
   transition: background .2s, color .2s, border-color .2s;
 }
 .carte-nav a:hover, .carte-nav a.actif { background: var(--rouge); border-color: var(--rouge); color: #000; opacity: 1; }

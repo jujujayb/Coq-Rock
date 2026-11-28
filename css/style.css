@@ -9,8 +9,8 @@
   --gris: #2a2a2a;     /* bordures, séparateurs */
   --gris-texte: #bbb;  /* texte secondaire */
   --largeur: 1080px;   /* largeur max du contenu */
-  --titre: "Lexend Peta", sans-serif;
-  --texte: "Open Sans", sans-serif;
+  --titre: "Luckiest Guy", cursive;   /* tous les titres */
+  --texte: "Open Sans", sans-serif;  /* tout le reste */
 }
 
 * { box-sizing: border-box; }
@@ -29,14 +29,14 @@ a:hover { opacity: .85; }
 
 h1, h2, h3 {
   font-family: var(--titre);
-  font-weight: 700;
+  font-weight: 400;
   text-transform: uppercase;
   line-height: 1.2;
   letter-spacing: .02em;
   margin: 0 0 .6em;
 }
 h1, h2 { color: var(--orange); }
-h2 { font-size: clamp(1.4rem, 3vw, 2rem); }
+h1, h2 { font-size: clamp(2rem, 5vw, 3rem); }
 
 .container { max-width: var(--largeur); margin: 0 auto; padding: 0 16px; }
 .center { text-align: center; }
@@ -120,8 +120,8 @@ h2 { font-size: clamp(1.4rem, 3vw, 2rem); }
 .hero { padding: 64px 0 60px; text-align: center; }
 .hero .logo-principal { width: min(340px, 80%); margin: 0 auto 40px; }
 .hero .accroche {
-  font-family: var(--titre); font-weight: 700; text-transform: uppercase;
-  font-size: clamp(.95rem, 2.2vw, 1.6rem); margin: 0 0 8px; letter-spacing: .03em;
+  font-family: var(--titre); font-weight: 400; text-transform: uppercase;
+  font-size: clamp(1.1rem, 2.8vw, 1.9rem); margin: 0 0 8px; letter-spacing: .03em;
 }
 .hero .adresse { margin: 0 0 24px; }
 .hero .nav { justify-content: center; }
@@ -138,7 +138,7 @@ h2 { font-size: clamp(1.4rem, 3vw, 2rem); }
 
 .bouton {
   display: inline-block; background: var(--orange); color: var(--blanc);
-  font-family: var(--titre); font-weight: 700; text-transform: uppercase;
+  font-family: var(--texte); font-weight: 700; text-transform: uppercase;
   text-decoration: none; padding: 10px 22px; letter-spacing: .04em;
 }
 
