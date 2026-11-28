@@ -10,10 +10,40 @@
   <link rel="apple-touch-icon" href="img/cropped-pfp-180x180.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Lexend+Peta:wght@400;700&family=Open+Sans:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lexend+Peta:wght@400;700&family=Open+Sans:ital,wght@0,400;0,700;1,400&family=Luckiest+Guy&family=Montserrat:wght@400;500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/carte.css">
 </head>
-<body>
+<body class="page-carte">
+
+  <!-- Pictos (frites, boisson, dessert, poisson) : utilisés plus bas avec <use href="#..."> -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-frites" viewBox="0 0 32 32" fill="currentColor">
+      <rect x="9" y="3" width="3" height="13" rx="1.5"/><rect x="13.5" y="1" width="3" height="15" rx="1.5"/>
+      <rect x="18" y="2" width="3" height="14" rx="1.5"/><rect x="22" y="5" width="2.6" height="11" rx="1.3"/>
+      <rect x="6.5" y="6" width="2.6" height="10" rx="1.3"/>
+      <path d="M5 13c3 2 7 2.5 11 2.5S24 15 27 13l-2.4 16c-.2 1.2-1.2 2-2.4 2H9.8c-1.2 0-2.2-.8-2.4-2z"/>
+    </symbol>
+    <symbol id="i-boisson" viewBox="0 0 32 32" fill="currentColor">
+      <path d="M16.5 9 18.8 1.5h4.2v2h-2.7L18.6 9z"/>
+      <rect x="6" y="8.5" width="20" height="4" rx="1.5"/>
+      <path d="M7.5 14h17l-2 15.5c-.2 1-1 1.5-2 1.5h-9c-1 0-1.8-.5-2-1.5z"/>
+    </symbol>
+    <symbol id="i-dessert" viewBox="0 0 32 32" fill="currentColor">
+      <circle cx="11" cy="10" r="5.5"/><circle cx="18" cy="9" r="6"/>
+      <path d="M22.5 4.5 29 1l.8 1.4-6.2 3.6z"/>
+      <path d="M4 14h24c0 5.5-4.5 9-12 9S4 19.5 4 14z"/>
+      <rect x="14.5" y="22" width="3" height="5"/><rect x="10" y="27" width="12" height="3" rx="1.5"/>
+    </symbol>
+    <symbol id="i-poisson" viewBox="0 0 120 80" fill="currentColor">
+      <path d="M30 40c0-18 18-28 40-28 16 0 28 8 34 16l14-12-4 24 4 24-14-12c-6 8-18 16-34 16-22 0-40-10-40-28z"/>
+      <path d="M44 14 48 2l6 10 4-12 5 12 6-10 2 12z"/>
+      <circle cx="50" cy="34" r="5" fill="#0b1016"/><circle cx="50" cy="34" r="2" fill="currentColor"/>
+      <path d="M58 46c8-2 18-1 24 3-6 5-16 6-24 2z" fill="none" stroke="#0b1016" stroke-width="2.5"/>
+      <path d="M50 66l-2 10M60 67l1 10" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+      <path d="M10 26l10 4-8 3 10 4" fill="none" stroke="#ff3d0a" stroke-width="3" stroke-linejoin="round"/>
+    </symbol>
+  </svg>
 
   <header class="site-header">
     <div class="container">
@@ -26,214 +56,274 @@
     </div>
   </header>
 
-  <main class="container">
+  <div class="carte-hero">
+    <img src="img/logo.png" alt="Coq Rock – La Suite" width="767" height="347">
+  </div>
 
-    <nav class="onglets">
-      <a href="#unite">À l’unité</a>
-      <a href="#boissons">Boissons</a>
-      <a href="#menus">Menus</a>
-    </nav>
+  <nav class="carte-nav" aria-label="Rubriques de la carte">
+    <a href="#burgers">Burgers</a>
+    <a href="#sandwichs">Sandwichs</a>
+    <a href="#salades">Salades</a>
+    <a href="#tenders">Tenders</a>
+    <a href="#fish">Fish &amp; Chips</a>
+    <a href="#a-cote">À côté</a>
+    <a href="#menus">Menus</a>
+    <a href="#boissons">Boissons</a>
+  </nav>
 
-    <!-- =====================================================
-         À L'UNITÉ
-         Pour modifier un plat : change le nom, le prix ou la description.
-         Pour ajouter un plat : copie un bloc <div class="plat">…</div>.
-         ===================================================== -->
-    <h2 class="titre-partie" id="unite">À l’unité</h2>
+  <!-- =========================================================
+       MODE D'EMPLOI
+       Un plat = un bloc <li>…</li>. Pour en ajouter un, copie un <li> existant.
+       Le nom va dans <span class="nom">, le prix dans <span class="prix">,
+       la description dans <p>.
+       ========================================================= -->
+  <main class="carte">
 
-    <section class="categorie">
-      <h2>Burgers</h2>
-      <div class="plat"><strong>Coq French (Pain Blanc)</strong> — <span class="prix">12€</span>
-        <p>Sauce burger maison, tenders, oignons confits, cheddar, camembert, salade, tomate.</p></div>
-      <div class="plat"><strong>Coq Indien (Pain Blanc)</strong> — <span class="prix">12€</span>
-        <p>Sauce curry / gingembre maison, tenders, poivrons confits, cheddar, chèvre, miel, salade.</p></div>
-      <div class="plat"><strong>Coq Tattoo (Pain Noir – Encre de Seiche)</strong> — <span class="prix">14€</span>
-        <p>Sauce mayo espelette / paprika maison, tenders, oignons confits, gouda, lards, pickles de cornichons, emmental, salade, tomate.</p></div>
-      <div class="plat"><strong>Crousty Fish (Pain Buns)</strong> — <span class="prix">14€</span>
-        <p>Sauce tartare maison, fish panure maison, sauce BBQ, cheddar, salade.</p></div>
-      <div class="plat"><strong>Coq Summer (Pain Rose – Betterave)</strong> — <span class="prix">14€</span>
-        <p>Sauce crème de moutarde maison, tenders, oignons crus, emmental, trio de carottes, salade, tomate.</p></div>
-      <div class="plat"><strong>Coq Dusse (Pain Blanc)</strong> — <span class="prix">14€</span>
-        <p>Burger de saison hiver : sauce crème de moutarde maison, tenders, oignons confits, reblochon, pommes de terre natures, rosette, raclette, salade.</p></div>
-      <div class="plat"><strong>Flash Burger</strong>
-        <p>Pas annoncé. Pas prévu. Surprise totale. <a href="flash-burgers.html">Voir l’historique</a>.</p></div>
+    <!-- ===== BURGERS ===== -->
+    <section class="bloc" id="burgers">
+      <div class="cadre cadre-etoile">
+        <h2 class="gros-titre">Nos Burgers</h2>
+        <ul class="liste">
+          <li>
+            <div class="ligne"><span class="nom">Coq French (Pain Blanc)</span><span class="pointilles"></span><span class="prix">12€</span></div>
+            <p>Sauce Burger “Maison”, Tenders, Oignons confits, Cheddar, Camembert, Salade, Tomate.</p>
+          </li>
+          <li>
+            <div class="ligne"><span class="nom">Coq Indien (Pain Blanc)</span><span class="pointilles"></span><span class="prix">12€</span></div>
+            <p>Sauce Curry / Gingembre “Maison”, Tenders, Poivrons confits, Cheddar, Chèvre, Miel, Salade.</p>
+          </li>
+          <li>
+            <div class="ligne"><span class="nom">Coq Tattoo (Pain Noir - Encre de Seiche)</span><span class="pointilles"></span><span class="prix">14€</span></div>
+            <p>Sauce Mayo Espelette / Paprika “Maison”, Tenders, Oignons confits, Gouda, Lards, Pickles cornichons, Emmental, Salade, Tomate.</p>
+          </li>
+          <li>
+            <div class="ligne"><span class="nom">Crousty Fish (Pain Buns)</span><span class="pointilles"></span><span class="prix">14€</span></div>
+            <p>Sauce Tartare “Maison”, Fish panure “Maison”, Sauce BBQ, Cheddar, Salade.</p>
+          </li>
+          <li>
+            <div class="ligne"><span class="nom">Coq Summer (Pain Rose - Betterave) : <span class="saison">Saison Été (Juin à Septembre)</span></span><span class="pointilles"></span><span class="prix">14€</span></div>
+            <p>Sauce Crème de Moutarde “Maison”, Tenders, Oignons crus, Emmental, Trio de Carottes, Salade, Tomate.</p>
+          </li>
+          <li>
+            <div class="ligne"><span class="nom">Coq Dusse (Pain Blanc) : <span class="saison">Saison Hiver (Novembre à Février)</span></span><span class="pointilles"></span><span class="prix">14€</span></div>
+            <p>Sauce Crème de Moutarde “Maison”, Tenders, Oignons confits, Reblochon, Pommes de Terre natures, Rosette, Raclette, Salade.</p>
+          </li>
+          <li>
+            <div class="ligne"><span class="nom"><a href="flash-burgers.html" style="color:inherit">Flash Burger</a></span><span class="pointilles"></span><span class="prix">Voir Ardoise</span></div>
+          </li>
+        </ul>
+        <div class="en-menu">
+          <span class="en-menu-titre">En menu</span>
+          <span class="option" title="+ frites"><svg class="picto" aria-label="frites"><use href="#i-frites"/></svg> +3,50€</span>
+          <span class="option" title="+ frites + boisson"><svg class="picto" aria-label="frites"><use href="#i-frites"/></svg><svg class="picto" aria-label="boisson"><use href="#i-boisson"/></svg> +5,50€</span>
+          <span class="option" title="+ frites + boisson + dessert"><svg class="picto" aria-label="frites"><use href="#i-frites"/></svg><svg class="picto" aria-label="boisson"><use href="#i-boisson"/></svg><svg class="picto" aria-label="dessert"><use href="#i-dessert"/></svg> +8€</span>
+        </div>
+      </div>
     </section>
 
-    <section class="categorie">
-      <h2>Salades</h2>
-      <div class="plat"><strong>Coq Classic</strong> — <span class="prix">16€</span>
-        <p>Salade (mélange gourmand), tenders, pommes de terre natures, tomates, huile d’olive, parmesan, velours balsamique, persil plat, sauce mayo espelette / paprika maison.</p></div>
-      <div class="plat"><strong>Coq Hot Biquette</strong> — <span class="prix">16€</span>
-        <p>Salade (mélange gourmand), figues séchées, noix de pécan, huile d’olive, velours balsamique, pain grillé, fromage de chèvre, lard grillé, miel liquide, sauce crème de moutarde maison.</p></div>
-      <div class="plat"><strong>Coq Bowl – Salade de saison été</strong> — <span class="prix">16€</span>
-        <p>Salade (mélange gourmand), tenders, huile d’olive, radis, trio de carottes, avocat, melon, velours balsamique framboise, parmesan, persil plat, sauce crème de moutarde maison.</p></div>
+    <!-- ===== SANDWICHS ===== -->
+    <section class="bloc" id="sandwichs">
+      <h2 class="gros-titre">Sandwichs <small>Baguette fraîche</small></h2>
+      <ul class="liste">
+        <li>
+          <div class="ligne"><span class="nom">Coq Ricain</span><span class="pointilles"></span><span class="prix">11€</span></div>
+          <p>Sauce “Maison” au choix (Mayo Espelette / Paprika ou Crème de Moutarde), Tenders, Huile d’olive, Salade, Velours Balsamique, Frites.</p>
+        </li>
+        <li>
+          <div class="ligne"><span class="nom">Coq Club</span><span class="pointilles"></span><span class="prix">9,50€</span></div>
+          <p>Sauce “Maison” au choix (Mayo Espelette / Paprika ou Crème de Moutarde), Tenders, Huile d’olive, Salade, Velours Balsamique, Tomates.</p>
+        </li>
+      </ul>
+      <div class="en-menu">
+        <span class="en-menu-titre">En menu</span>
+        <span class="option" title="+ boisson"><svg class="picto" aria-label="boisson"><use href="#i-boisson"/></svg> +2€</span>
+        <span class="option" title="+ boisson + dessert"><svg class="picto" aria-label="boisson"><use href="#i-boisson"/></svg><svg class="picto" aria-label="dessert"><use href="#i-dessert"/></svg> +4,50€</span>
+      </div>
     </section>
 
-    <section class="categorie">
-      <h2>Sandwichs</h2>
-      <div class="plat"><strong>Coq Ricain</strong> — <span class="prix">11€</span>
-        <p>Sauce maison au choix (mayo espelette / paprika ou crème de moutarde), tenders, huile d’olive, salade, velours balsamique, frites.</p></div>
-      <div class="plat"><strong>Coq Club</strong> — <span class="prix">9,50€</span>
-        <p>Sauce maison au choix (mayo espelette / paprika ou crème de moutarde), tenders, huile d’olive, salade, velours balsamique, tomates.</p></div>
+    <!-- ===== SALADES ===== -->
+    <section class="bloc" id="salades">
+      <h2 class="gros-titre">Nos Salades</h2>
+      <ul class="liste">
+        <li>
+          <div class="ligne"><span class="nom">Coq Classic</span><span class="pointilles"></span><span class="prix">16€</span></div>
+          <p>Salade (mélange gourmand), Tenders, Pommes de Terre natures, Tomates, Huile d’olive, Parmesan, Velours balsamique, Persil Plat, Sauce Mayo Espelette / Paprika “Maison”.</p>
+        </li>
+        <li>
+          <div class="ligne"><span class="nom">Coq Hot Biquette</span><span class="pointilles"></span><span class="prix">16€</span></div>
+          <p>Salade (mélange gourmand), Figues Séchées, Noix de Pécan, Huile d’olive, Velours balsamique, Pain Grillé, Fromage de Chèvre, Miel Liquide, Lards grillés, Sauce Crème de Moutarde “Maison”.</p>
+        </li>
+        <li>
+          <div class="ligne"><span class="nom">Coq Bowl : <span class="saison">Saison Été (Juin à Septembre)</span></span><span class="pointilles"></span><span class="prix">16€</span></div>
+          <p>Salade (mélange gourmand), Tenders, Huile d’olive, Radis, Trio de Carottes, Avocat, Melon, Velours Balsamique Framboise, Parmesan, Persil Plat, Sauce Crème de Moutarde “Maison”.</p>
+        </li>
+      </ul>
+      <div class="en-menu">
+        <span class="en-menu-titre">En menu</span>
+        <span class="option" title="+ boisson"><svg class="picto" aria-label="boisson"><use href="#i-boisson"/></svg> +2€</span>
+        <span class="option" title="+ boisson + dessert"><svg class="picto" aria-label="boisson"><use href="#i-boisson"/></svg><svg class="picto" aria-label="dessert"><use href="#i-dessert"/></svg> +4,50€</span>
+      </div>
     </section>
 
-    <section class="categorie">
-      <h2>Tenders Maison</h2>
-      <p>Blanc de poulet frit avec panure cornflakes.</p>
-      <div class="plat">3 pièces — <span class="prix">5,50€</span><br>6 pièces — <span class="prix">10,50€</span><br>12 pièces — <span class="prix">19,50€</span></div>
+    <!-- ===== TENDERS ===== -->
+    <section class="bloc tenders" id="tenders">
+      <h2 class="tenders-titre">Tenders (blancs de poulet frit avec panure cornflakes)</h2>
+      <div class="tenders-cols">
+        <div>
+          <h3>À l’unité</h3>
+          <ul class="liste">
+            <li><div class="ligne"><span class="nom">Par 3</span><span class="pointilles"></span><span class="prix">5,50€</span></div></li>
+            <li><div class="ligne"><span class="nom">Par 6</span><span class="pointilles"></span><span class="prix">10,50€</span></div></li>
+            <li><div class="ligne"><span class="nom">Par 12</span><span class="pointilles"></span><span class="prix">19,50€</span></div></li>
+          </ul>
+        </div>
+        <div>
+          <h3>En menu <small>(Sauce Forestière +2€)</small></h3>
+          <ul class="liste">
+            <li><div class="ligne"><span class="nom">Par 3 + Frites + Soft + Sauce</span><span class="pointilles"></span><span class="prix">12€</span></div></li>
+            <li><div class="ligne"><span class="nom">Par 6 + Frites + Soft + Sauce</span><span class="pointilles"></span><span class="prix">17€</span></div></li>
+          </ul>
+        </div>
+      </div>
+      <img class="tenders-coq" src="img/coq-noir.png" alt="" width="211" height="285">
     </section>
 
-    <section class="categorie">
-      <h2>Fish &amp; Chips</h2>
-      <div class="plat"><strong>Poisson du moment</strong> — <span class="prix">18€</span>
-        <p>Panure maison à base de cidre, blé noir et paprika.<br>Servi avec sauce tartare maison, citron et frites fraîches.</p></div>
+    <!-- ===== FISH & CHIPS ===== -->
+    <section class="bloc fish" id="fish">
+      <div class="cadre">
+        <svg class="picto-fish" viewBox="0 0 120 80" aria-hidden="true"><use href="#i-poisson"/></svg>
+        <h2 class="gros-titre">Fish &amp; Chips</h2>
+        <ul class="liste">
+          <li>
+            <div class="ligne"><span class="nom">Poisson du Moment</span><span class="pointilles"></span><span class="prix">18€</span></div>
+            <p>Panure “Maison” à base de Cidre, Blé Noir &amp; Paprika, Sauce Tartare “Maison”, 1/4 de Citron, Frites Fraîches.</p>
+          </li>
+        </ul>
+        <div class="en-menu">
+          <span class="en-menu-titre">En menu</span>
+          <span class="option" title="+ boisson"><svg class="picto" aria-label="boisson"><use href="#i-boisson"/></svg> +2€</span>
+          <span class="option" title="+ boisson + dessert"><svg class="picto" aria-label="boisson"><use href="#i-boisson"/></svg><svg class="picto" aria-label="dessert"><use href="#i-dessert"/></svg> +4,50€</span>
+        </div>
+      </div>
     </section>
 
-    <section class="categorie">
-      <h2>Accompagnements</h2>
-      <div class="plat"><strong>Frites – La Ferme de Kerveloy (Pleyben)</strong> — <span class="prix">4,50€</span>
-        <p>Assaisonnement mélange d’épices.</p></div>
-      <div class="plat"><strong>Poêlée de légumes</strong> — <span class="prix">5€</span>
-        <p>Pommes de terre, carottes, courgettes, poivrons, oignons, ail, champignons, huile d’olive, sauce soja, herbes de Provence, sel, poivre.</p></div>
+    <!-- ===== À CÔTÉ ===== -->
+    <section class="bloc" id="a-cote">
+      <h2 class="gros-titre">À côté</h2>
+      <div class="colonnes">
+        <div>
+          <h3 class="sous-titre">Accompagnements</h3>
+          <ul class="liste">
+            <li>
+              <div class="ligne"><span class="nom">Frites Fraîches</span><span class="pointilles"></span><span class="prix">4,50€</span></div>
+              <p>La Ferme de Kerveloy (Pleyben), assaisonnement mélange d’épices.</p>
+            </li>
+            <li>
+              <div class="ligne"><span class="nom">Poêlée de Légumes</span><span class="pointilles"></span><span class="prix">5€</span></div>
+              <p>Pommes de terre, carottes, courgettes, poivrons, oignons, ail, champignons, huile d’olive, sauce soja, herbes de Provence.</p>
+            </li>
+          </ul>
+          <h3 class="sous-titre">Sauces</h3>
+          <ul class="liste">
+            <li>
+              <div class="ligne"><span class="nom">Sauces “Maison”</span><span class="pointilles"></span><span class="prix">1,50€</span></div>
+              <p>Mayo Espelette / Paprika, Crème de Moutarde, Tartare, Curry / Gingembre.</p>
+            </li>
+            <li>
+              <div class="ligne"><span class="nom">Sauce Forestière</span><span class="pointilles"></span><span class="prix">4€</span></div>
+              <p>Crème champignons.</p>
+            </li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="sous-titre">Desserts</h3>
+          <ul class="liste">
+            <li>
+              <div class="ligne"><span class="nom">Fromage Blanc</span><span class="pointilles"></span><span class="prix">3,50€</span></div>
+              <p>Fruits rouges, caramel ou chocolat.</p>
+            </li>
+            <li>
+              <div class="ligne"><span class="nom">Mix Fruits Frais : <span class="saison">Saison Été</span></span><span class="pointilles"></span><span class="prix">4€</span></div>
+            </li>
+          </ul>
+        </div>
+      </div>
     </section>
 
-    <section class="categorie">
-      <h2>Suppléments</h2>
-      <div class="plat"><strong>Sauce Forestière</strong> — <span class="prix">4€</span>
-        <p>Crème champignons.</p></div>
-      <div class="plat"><strong>Sauces Maison</strong> — <span class="prix">1,50€</span>
-        <p>Mayo espelette / paprika, crème de moutarde, tartare, curry / gingembre.</p></div>
+    <!-- ===== MENUS SPÉCIAUX ===== -->
+    <section class="bloc" id="menus">
+      <h2 class="gros-titre">Nos Menus</h2>
+      <div class="menus-speciaux">
+        <div class="menu-carte">
+          <h3>Coq’Tudiant <span class="prix">12,50€</span></h3>
+          <p class="condition">Sur présentation de la carte étudiante.</p>
+          <p class="formule">Burger + Frites + Soft + Sauce</p>
+          <p>Pain blanc, sauce burger maison, tenders, oignons confits, cheddar, salade, tomate. Frites (mix d’épices), boisson soft (25cl), sauce mayo espelette/paprika ou barbecue.</p>
+        </div>
+        <div class="menu-carte">
+          <h3>P’tit Rocker <span class="prix">12€</span></h3>
+          <p class="condition">Jusqu’à 10 ans.</p>
+          <p class="formule">P’tit Coq + Frites + Soft + Dessert</p>
+          <p>Pain buns, sauce burger maison, tenders, oignons confits et caramélisés, double cheddar, tomate, salade. Frites, soft (25cl), sauce, fromage blanc (caramel, fruits rouges ou chocolat).</p>
+        </div>
+        <div class="menu-carte">
+          <h3>Bucket Tenders <span class="prix">24,50€</span></h3>
+          <p class="condition">Uniquement le soir.</p>
+          <p class="formule">18 Tenders + 3 Sauces</p>
+          <p>Sauces au choix, sauf Forestière.</p>
+        </div>
+        <div class="menu-carte">
+          <h3>Coq DJ <span class="prix">20€</span></h3>
+          <p class="condition">Uniquement lors des soirées.</p>
+          <p class="formule">Burger + Frites + Bière Craft 50cl</p>
+          <p>Burger au choix (sauf Flash) et une sauce (sauf Forestière).</p>
+        </div>
+      </div>
     </section>
 
-    <section class="categorie">
-      <h2>Desserts</h2>
-      <div class="plat"><strong>Fromage blanc</strong> — <span class="prix">3,50€</span>
-        <p>Fruits rouges, caramel ou chocolat.</p></div>
-      <div class="plat"><strong>Mix fruits frais (saison été)</strong> — <span class="prix">4€</span></div>
-    </section>
+    <!-- ===== BOISSONS ===== -->
+    <section class="bloc" id="boissons">
+      <h2 class="gros-titre">Boissons</h2>
+      <div class="colonnes">
+        <div>
+          <h3 class="sous-titre">Bières Pression</h3>
+          <div class="contenances"><span style="width:4.2em;text-align:right">25cl</span><span style="width:4.2em;text-align:right">50cl</span></div>
+          <ul class="liste">
+            <li class="multi"><div class="ligne"><span class="nom">Gallia Coq d’Habitude</span><span class="pointilles"></span><span class="prix"><span>3,20€</span><span>6€</span></span></div></li>
+            <li class="multi"><div class="ligne"><span class="nom">Bière du Moment</span><span class="pointilles"></span><span class="prix"><span>3,90€</span><span>7,50€</span></span></div></li>
+            <li class="multi"><div class="ligne"><span class="nom">Mort Subite White</span><span class="pointilles"></span><span class="prix"><span>4€</span><span>7,80€</span></span></div></li>
+          </ul>
 
-    <!-- =====================================================
-         BOISSONS
-         ===================================================== -->
-    <h2 class="titre-partie" id="boissons">Boissons</h2>
+          <h3 class="sous-titre">Bières Bouteille</h3>
+          <ul class="liste">
+            <li>
+              <div class="ligne"><span class="nom">Brasserie de l’Hermine</span><span class="pointilles"></span><span class="prix">5,50€</span></div>
+              <p>Nénette, Voyou, Petite Fripouille, Triple Buse.</p>
+            </li>
+            <li><div class="ligne"><span class="nom">Desperados</span><span class="pointilles"></span><span class="prix">5€</span></div></li>
+            <li><div class="ligne"><span class="nom">Heineken 0.0</span><span class="pointilles"></span><span class="prix">3,50€</span></div></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="sous-titre">Vins</h3>
+          <div class="contenances"><span style="width:4.2em;text-align:right">12cl</span><span style="width:4.2em;text-align:right">25cl</span><span style="width:4.2em;text-align:right">50cl</span></div>
+          <ul class="liste">
+            <li class="multi"><div class="ligne"><span class="nom">Rosé Corse</span><span class="pointilles"></span><span class="prix"><span>2,60€</span><span>5€</span><span>9,50€</span></span></div></li>
+            <li class="multi"><div class="ligne"><span class="nom">Côte du Rhône</span><span class="pointilles"></span><span class="prix"><span>2,60€</span><span>5€</span><span>9,50€</span></span></div></li>
+            <li class="multi"><div class="ligne"><span class="nom">Chardonnay</span><span class="pointilles"></span><span class="prix"><span>2,60€</span><span>5€</span><span>9,50€</span></span></div></li>
+          </ul>
 
-    <section class="categorie">
-      <h2>Bières Pression</h2>
-      <div class="plat"><strong>Gallia Coq d’Habitude</strong>
-        <p>25cl — 3,20€ · 50cl — 6€</p></div>
-      <div class="plat"><strong>Bière du moment</strong>
-        <p>25cl — 3,90€ · 50cl — 7,50€</p></div>
-      <div class="plat"><strong>Mort Subite White</strong>
-        <p>25cl — 4€ · 50cl — 7,80€</p></div>
-    </section>
-
-    <section class="categorie">
-      <h2>Bières Bouteille</h2>
-      <div class="plat"><strong>Bières de la Brasserie de l’Hermine</strong> (Nénette, Voyou, Petite Fripouille, Triple Buse) — <span class="prix">5,50€</span></div>
-      <div class="plat"><strong>Desperados</strong> — <span class="prix">5€</span></div>
-      <div class="plat"><strong>Heineken 0.0</strong> — <span class="prix">3,50€</span></div>
-    </section>
-
-    <section class="categorie">
-      <h2>Vins</h2>
-      <div class="plat"><strong>Rosé Corse</strong>
-        <p>12cl — 2,60€ · 25cl — 5€ · 50cl — 9,50€</p></div>
-      <div class="plat"><strong>Côte du Rhône (Rouge)</strong>
-        <p>12cl — 2,60€ · 25cl — 5€ · 50cl — 9,50€</p></div>
-      <div class="plat"><strong>Chardonnay (Blanc)</strong>
-        <p>12cl — 2,60€ · 25cl — 5€ · 50cl — 9,50€</p></div>
-    </section>
-
-    <section class="categorie">
-      <h2>Autres Boissons</h2>
-      <div class="plat"><strong>Monaco / Twist</strong> — <span class="prix">3,80€</span></div>
-      <div class="plat"><strong>Kir vin blanc</strong> — <span class="prix">3,20€</span></div>
-      <div class="plat"><strong>Softs</strong> — <span class="prix">3€</span></div>
-      <div class="plat"><strong>Diabolo</strong> — <span class="prix">2,80€</span></div>
-      <div class="plat"><strong>Sirop eau</strong> — <span class="prix">2,50€</span></div>
-      <div class="plat"><strong>Café Lavazza</strong> — <span class="prix">1,80€</span></div>
-    </section>
-
-    <!-- =====================================================
-         MENUS
-         ===================================================== -->
-    <h2 class="titre-partie" id="menus">Menus</h2>
-
-    <section class="categorie">
-      <h2>Burger + Frites</h2>
-      <div class="plat">French – Indien — <span class="prix">15,50€</span><br>Tattoo – Dusse – Summer – Crousty Fish — <span class="prix">17,50€</span><br>Flash — Voir ardoise</div>
-    </section>
-
-    <section class="categorie">
-      <h2>Burger + Frites + Boisson Soft</h2>
-      <div class="plat">French – Indien — <span class="prix">17,50€</span><br>Tattoo – Dusse – Summer – Crousty Fish — <span class="prix">19,50€</span><br>Flash — Voir ardoise</div>
-    </section>
-
-    <section class="categorie">
-      <h2>Burger + Frites + Boisson Soft + Dessert</h2>
-      <div class="plat">French – Indien — <span class="prix">20€</span><br>Tattoo – Dusse – Summer – Crousty Fish — <span class="prix">22€</span><br>Flash — Voir ardoise</div>
-    </section>
-
-    <section class="categorie">
-      <h2>Sandwich + Boisson Soft</h2>
-      <div class="plat">Ricain — <span class="prix">13€</span><br>Club — <span class="prix">11,50€</span></div>
-    </section>
-
-    <section class="categorie">
-      <h2>Sandwich + Boisson Soft + Dessert</h2>
-      <div class="plat">Ricain — <span class="prix">15,50€</span><br>Club — <span class="prix">14€</span></div>
-    </section>
-
-    <section class="categorie">
-      <h2>Salade + Boisson Soft</h2>
-      <div class="plat">Classic – Hot Biquette – Bowl — <span class="prix">18€</span></div>
-    </section>
-
-    <section class="categorie">
-      <h2>Salade + Boisson Soft + Dessert</h2>
-      <div class="plat">Classic – Hot Biquette – Bowl — <span class="prix">20,50€</span></div>
-    </section>
-
-    <section class="categorie">
-      <h2>Fish &amp; Chips + Boisson Soft</h2>
-      <div class="plat">Poisson du moment — <span class="prix">20€</span></div>
-    </section>
-
-    <section class="categorie">
-      <h2>Fish &amp; Chips + Boisson Soft + Dessert</h2>
-      <div class="plat">Poisson du moment — <span class="prix">22,50€</span></div>
-    </section>
-
-    <section class="categorie">
-      <h2>Menu Étudiant</h2>
-      <p class="note">Sur présentation de la carte.</p>
-      <div class="plat"><strong>Le Coq’Tudiant (Pain blanc)</strong> — <span class="prix">12,50€</span>
-        <p>Sauce burger maison, tenders, oignons confits, cheddar, salade, tomate<br>Frites (mix d’épices)<br>Boisson soft (25cl)<br>Sauce (mayo espelette/paprika ou barbecue)</p></div>
-    </section>
-
-    <section class="categorie">
-      <h2>Menu Tenders Maison</h2>
-      <p class="note">Assiette avec salade, ¼ de tomate et velours balsamique.</p>
-      <div class="plat">3 Tenders + Frites + Soft + Sauce (Forestière + 2€) — <span class="prix">12€</span><br>6 Tenders + Frites + Soft + Sauce (Forestière + 2€) — <span class="prix">17€</span></div>
-    </section>
-
-    <section class="categorie">
-      <h2>Bucket Tenders Maison</h2>
-      <p class="note">Uniquement le soir.</p>
-      <div class="plat">Bucket 18 Tenders + 3 Sauces (Sauf Forestière) — <span class="prix">24,50€</span></div>
-    </section>
-
-    <section class="categorie">
-      <h2>Menu P’tit Rocker</h2>
-      <p class="note">Menu valable jusqu’à 10 ans.</p>
-      <div class="plat"><strong>Le P’tit Coq (Pain buns)</strong> — <span class="prix">12€</span>
-        <p>Sauce burger maison, tenders, oignons confits et caramélisés, double cheddar, tomate, salade.<br>Frites (mix d’épices)<br>Boisson soft (25cl)<br>Sauce<br>Dessert (Fromage Blanc Caramel / Fruits Rouges ou Chocolat)</p></div>
-    </section>
-
-    <section class="categorie">
-      <h2>Menu Coq DJ</h2>
-      <p class="note">Uniquement lors des soirées.</p>
-      <div class="plat">Burger (sauf Flash) + Frites + Bière Craft (50cl) + Sauce (sauf Forestière) — <span class="prix">20€</span></div>
+          <h3 class="sous-titre">Autres Boissons</h3>
+          <ul class="liste">
+            <li><div class="ligne"><span class="nom">Monaco / Twist</span><span class="pointilles"></span><span class="prix">3,80€</span></div></li>
+            <li><div class="ligne"><span class="nom">Kir Vin Blanc</span><span class="pointilles"></span><span class="prix">3,20€</span></div></li>
+            <li><div class="ligne"><span class="nom">Softs</span><span class="pointilles"></span><span class="prix">3€</span></div></li>
+            <li><div class="ligne"><span class="nom">Diabolo</span><span class="pointilles"></span><span class="prix">2,80€</span></div></li>
+            <li><div class="ligne"><span class="nom">Sirop à l’Eau</span><span class="pointilles"></span><span class="prix">2,50€</span></div></li>
+            <li><div class="ligne"><span class="nom">Café Lavazza</span><span class="pointilles"></span><span class="prix">1,80€</span></div></li>
+          </ul>
+        </div>
+      </div>
     </section>
 
   </main>

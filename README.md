@@ -9,7 +9,8 @@ Site statique (HTML + CSS, sans WordPress, sans base de données) de **coqrock.f
 | `index.html` | Page d'accueil (présentation, photos, avis) |
 | `carte.html` | La carte : plats, boissons, menus et prix |
 | `flash-burgers.html` | L'historique des Flash Burgers |
-| `css/style.css` | Tout le style (couleurs, polices, mise en page) |
+| `css/style.css` | Le style général (couleurs, polices, mise en page) |
+| `css/carte.css` | Le style de la page carte (look du menu imprimé) |
 | `img/` | Logos et photos (`img/flash/` = photos des flash burgers) |
 | `404.html` | Page affichée quand une adresse n'existe pas |
 | `_redirects` | Redirige les anciennes adresses WordPress vers les nouvelles pages |

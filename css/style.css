@@ -89,26 +89,6 @@ h2 { font-size: clamp(1.4rem, 3vw, 2rem); }
 .avis cite { display: block; margin-top: 10px; font-style: normal; font-weight: 700; color: var(--orange); }
 .etoiles { color: #fcb900; letter-spacing: 2px; }
 
-/* ---------- Carte ---------- */
-.onglets { display: flex; gap: 6px; flex-wrap: wrap; margin: 16px 0 40px; }
-.onglets a {
-  color: var(--blanc); text-decoration: none; font-weight: 700;
-  text-transform: uppercase; padding: 8px 16px; font-size: 15px;
-}
-.onglets a:hover { background: var(--orange); opacity: 1; }
-
-.categorie { padding: 28px 0; border-bottom: 1px solid var(--gris); }
-.categorie:last-child { border-bottom: 0; }
-.categorie h2 { font-size: 1.15rem; margin-bottom: 14px; }
-.titre-partie { font-size: 1.6rem; margin: 48px 0 0; padding-top: 16px; scroll-margin-top: 16px; }
-.titre-partie:first-of-type { margin-top: 0; }
-
-.plat { margin: 0 0 14px; }
-.plat strong { font-weight: 700; }
-.plat p { margin: 0; color: var(--blanc); }
-.prix { white-space: nowrap; }
-.note { color: var(--gris-texte); font-style: italic; margin: -6px 0 12px; }
-
 /* ---------- Flash burgers ---------- */
 .flash { display: grid; grid-template-columns: 240px 1fr; border: 1px solid var(--gris); margin-bottom: 40px; }
 .flash img { width: 100%; height: 100%; aspect-ratio: 1; object-fit: cover; }

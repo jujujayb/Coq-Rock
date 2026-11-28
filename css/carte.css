@@ -1,0 +1,151 @@
+/* =========================================================
+   Coq Rock – style de la page CARTE (inspiré du menu imprimé)
+   ========================================================= */
+.page-carte {
+  --fond: #0b1016;      /* bleu nuit du menu papier */
+  --rouge: #ff3d0a;     /* orange vif des titres */
+  --creme: #f6e6ae;     /* noms des plats et prix */
+  --font-gros: "Luckiest Guy", cursive;
+  --font-menu: "Montserrat", sans-serif;
+  background: var(--fond);
+  font-family: var(--font-menu);
+}
+.page-carte .site-header { background: transparent; }
+
+.carte { max-width: 900px; margin: 0 auto; padding: 0 16px 40px; }
+
+/* ---------- Haut de page ---------- */
+.carte-hero {
+  text-align: center; padding: 30px 16px 40px;
+  background: url("../img/taches.png") center / cover no-repeat;
+}
+.carte-hero img { width: min(360px, 75%); margin: 0 auto; }
+
+.carte-nav {
+  display: flex; gap: 8px; flex-wrap: wrap; justify-content: center;
+  margin: 0 auto 56px; padding: 0 16px; max-width: 1100px;
+}
+.carte-nav a {
+  font-family: var(--font-gros); font-size: 1rem; letter-spacing: .03em;
+  color: var(--creme); text-decoration: none;
+  border: 2px solid var(--rouge); padding: 6px 14px 3px;
+}
+.carte-nav a:hover { background: var(--rouge); color: #000; opacity: 1; }
+
+/* ---------- Gros titres ---------- */
+.gros-titre {
+  font-family: var(--font-gros); font-weight: 400; text-transform: uppercase;
+  color: var(--rouge); font-size: clamp(2.6rem, 8vw, 4.4rem);
+  line-height: 1; letter-spacing: .01em; margin: 0 0 24px;
+}
+.gros-titre small {
+  font-size: .32em; margin-left: 10px; letter-spacing: .02em; white-space: nowrap;
+}
+
+.bloc { margin: 0 0 72px; scroll-margin-top: 20px; position: relative; }
+
+/* Cadre orange (burgers, fish & chips) */
+.cadre { border: 2px solid var(--rouge); padding: 0 32px 28px; margin-top: 2.2rem; }
+.cadre > .gros-titre {
+  display: inline-block; background: var(--fond);
+  margin: -.55em 0 10px -46px; padding: 0 16px 0 12px;
+}
+.cadre-etoile::after {
+  content: "✦"; position: absolute; right: -13px; bottom: -20px;
+  color: var(--rouge); font-size: 34px; line-height: 1;
+}
+
+/* ---------- Lignes de plats ---------- */
+.liste { list-style: none; margin: 0; padding: 0; }
+.liste li { margin: 0 0 18px; }
+.ligne { display: flex; align-items: baseline; gap: 10px; }
+.nom, .prix {
+  color: var(--creme); font-weight: 700; font-size: clamp(1rem, 2.2vw, 1.2rem); line-height: 1.3;
+}
+.nom .saison { font-weight: 400; }
+.pointilles { flex: 1; min-width: 24px; border-bottom: 2px dashed var(--creme); opacity: .8; transform: translateY(-4px); }
+.prix { white-space: nowrap; }
+.liste p { margin: 4px 0 0; font-size: .95rem; line-height: 1.5; color: #fff; }
+
+/* ---------- « En menu » avec pictos ---------- */
+.en-menu {
+  display: flex; align-items: center; flex-wrap: wrap; gap: 14px 40px;
+  margin-top: 26px; color: var(--creme); font-weight: 700; font-size: 1.35rem;
+}
+.en-menu-titre { font-family: var(--font-gros); color: var(--rouge); font-weight: 400; font-size: 1.6rem; letter-spacing: .02em; }
+.option { display: inline-flex; align-items: center; gap: 8px; white-space: nowrap; }
+.picto { width: 34px; height: 34px; color: #fff; flex: none; }
+
+/* ---------- Bandeau tenders ---------- */
+.tenders {
+  position: relative; color: var(--creme);
+  background-color: var(--rouge);
+  background-image: radial-gradient(rgba(0,0,0,.09) 2px, transparent 2.5px);
+  background-size: 14px 14px;
+  clip-path: polygon(0 0, 100% 0, 100% 86%, 0 100%);
+  padding: 0 32px 90px 190px;
+}
+.tenders-titre {
+  font-family: var(--font-gros); font-weight: 400; color: #fff; text-transform: uppercase;
+  background: #000; margin: 0 -10px 30px -170px; padding: 18px 24px 12px;
+  font-size: clamp(1rem, 2.4vw, 1.45rem); letter-spacing: .02em; text-align: center;
+  clip-path: polygon(0 12%, 100% 0, 98% 100%, 2% 92%);
+  position: relative; top: 26px;
+}
+.tenders-cols { display: grid; grid-template-columns: .85fr 1.6fr; gap: 0 28px; }
+.tenders-cols > div + div { border-left: 2px solid rgba(255,255,255,.35); padding-left: 28px; }
+.tenders h3 {
+  font-family: var(--font-gros); font-weight: 400; color: #fff; font-size: 1.9rem;
+  margin: 20px 0 10px; letter-spacing: .02em;
+}
+.tenders h3 small { display: block; font-family: var(--font-menu); font-weight: 700; font-size: .9rem; margin-top: 2px; }
+.tenders .pointilles { border-color: var(--creme); }
+.tenders .liste li { margin-bottom: 10px; }
+.tenders .nom, .tenders .prix { font-size: 1.1rem; }
+.tenders-coq {
+  position: absolute; left: -10px; bottom: 0; width: 190px;
+}
+
+/* ---------- Fish & chips ---------- */
+.fish { position: relative; }
+.fish .picto-fish { position: absolute; right: 24px; top: 30px; width: 130px; color: #fff; }
+.fish .cadre { border-width: 2px; padding-top: 36px; }
+.fish .cadre > .gros-titre { margin: 0 0 20px; padding: 0; background: none; }
+
+/* ---------- Petites sections (accompagnements, boissons…) ---------- */
+.colonnes { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 8px 48px; }
+.sous-titre {
+  font-family: var(--font-gros); font-weight: 400; color: var(--rouge);
+  font-size: 1.7rem; margin: 26px 0 14px; letter-spacing: .02em;
+}
+.contenances { display: flex; gap: 14px; justify-content: flex-end; color: var(--creme); font-size: .8rem; font-weight: 700; margin-bottom: 6px; }
+.liste .multi .prix { display: inline-grid; grid-auto-flow: column; grid-auto-columns: 4.2em; text-align: right; }
+
+/* ---------- Menus spéciaux ---------- */
+.menus-speciaux { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
+.menu-carte { border: 2px solid var(--rouge); padding: 22px 24px; }
+.menu-carte h3 {
+  font-family: var(--font-gros); font-weight: 400; color: var(--rouge);
+  font-size: 1.6rem; margin: 0 0 4px; letter-spacing: .02em;
+  display: flex; justify-content: space-between; align-items: baseline; gap: 12px;
+}
+.menu-carte h3 .prix { font-family: var(--font-menu); font-size: 1.3rem; }
+.menu-carte .formule { color: var(--creme); font-weight: 700; font-size: 1.02rem; margin: 0 0 6px; }
+.menu-carte .condition { margin: 0 0 14px; font-size: .85rem; font-style: italic; color: #ccc; }
+.menu-carte p { margin: 4px 0 0; font-size: .92rem; }
+
+/* ---------- Mobile ---------- */
+@media (max-width: 700px) {
+  .cadre { padding: 0 16px 22px; }
+  .cadre > .gros-titre { margin-left: -24px; }
+  .en-menu { gap: 12px 24px; font-size: 1.15rem; }
+  .picto { width: 28px; height: 28px; }
+  .tenders { padding: 0 16px 130px; clip-path: polygon(0 0, 100% 0, 100% 95%, 0 100%); }
+  .tenders-titre { margin: 0 -6px 20px; }
+  .tenders-cols { grid-template-columns: 1fr; }
+  .menus-speciaux { grid-template-columns: 1fr; }
+  .tenders-cols > div + div { border-left: 0; padding-left: 0; }
+  .tenders-coq { width: 90px; left: auto; right: 6px; }
+  .fish .picto-fish { width: 80px; right: 12px; top: 22px; }
+  .liste .multi .prix { grid-auto-columns: 3.8em; }
+}
