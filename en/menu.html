@@ -15,6 +15,7 @@
   <link rel="alternate" hreflang="en" href="https://coqrock.fr/en/menu.html">
   <link rel="stylesheet" href="../css/style.css">
   <link rel="stylesheet" href="../css/carte.css">
+  <script src="../js/topbar.js" defer></script>
 </head>
 <body class="page-carte">
 
@@ -39,14 +40,17 @@
     </symbol>
   </svg>
 
-  <header class="site-header">
+  <!-- ===== BARRE DE MENU (reste en haut quand on scrolle) ===== -->
+  <header class="topbar" id="topbar">
     <div class="container">
-      <a class="logo" href="index.html"><img src="../img/inlineLogotype.png" alt="Coq Rock" width="1352" height="285"></a>
-      <nav class="nav">
+      <a class="topbar-logo" href="index.html"><img src="../img/inlineLogotype.png" alt="Coq Rock" width="1352" height="285"></a>
+      <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="topnav"><span></span></button>
+      <nav class="nav topnav" id="topnav">
         <a href="index.html">Home</a>
         <a href="menu.html" class="actif">Menu</a>
         <a href="flash-burgers.html">Flash Burgers</a>
         <a class="lang" href="../carte.html" lang="fr" hreflang="fr">FR</a>
+        <a class="cta" href="menu.html">See the menu</a>
       </nav>
     </div>
   </header>

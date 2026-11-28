@@ -14,17 +14,21 @@
   <link rel="alternate" hreflang="fr" href="https://coqrock.fr/flash-burgers.html">
   <link rel="alternate" hreflang="en" href="https://coqrock.fr/en/flash-burgers.html">
   <link rel="stylesheet" href="css/style.css">
+  <script src="js/topbar.js" defer></script>
 </head>
 <body>
 
-  <header class="site-header">
+  <!-- ===== BARRE DE MENU (reste en haut quand on scrolle) ===== -->
+  <header class="topbar" id="topbar">
     <div class="container">
-      <a class="logo" href="index.html"><img src="img/inlineLogotype.png" alt="Coq Rock" width="1352" height="285"></a>
-      <nav class="nav">
+      <a class="topbar-logo" href="index.html"><img src="img/inlineLogotype.png" alt="Coq Rock" width="1352" height="285"></a>
+      <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="topnav"><span></span></button>
+      <nav class="nav topnav" id="topnav">
         <a href="index.html">Accueil</a>
         <a href="carte.html">Menus</a>
         <a href="flash-burgers.html" class="actif">Flash Burgers</a>
         <a class="lang" href="en/flash-burgers.html" lang="en" hreflang="en">EN</a>
+        <a class="cta" href="carte.html">Voir la carte</a>
       </nav>
     </div>
   </header>

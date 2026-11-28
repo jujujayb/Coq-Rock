@@ -14,6 +14,7 @@
   <link rel="alternate" hreflang="fr" href="https://coqrock.fr/">
   <link rel="alternate" hreflang="en" href="https://coqrock.fr/en/">
   <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/topbar.js" defer></script>
 </head>
 <body>
 
@@ -99,19 +100,6 @@
       </div>
     </section>
   </main>
-
-  <script>
-    // Barre du haut : plus opaque quand on scrolle + menu burger sur mobile
-    const bar = document.getElementById('topbar');
-    const burger = bar.querySelector('.burger');
-    const maj = () => bar.classList.toggle('scrolled', window.scrollY > 10);
-    addEventListener('scroll', maj, { passive: true }); maj();
-    burger.addEventListener('click', () => {
-      const ouvert = bar.classList.toggle('open');
-      burger.setAttribute('aria-expanded', ouvert);
-    });
-    bar.querySelectorAll('.topnav a').forEach(a => a.addEventListener('click', () => bar.classList.remove('open')));
-  </script>
 
   <!-- ===== FOOTER (same on every page) ===== -->
   <footer class="site-footer">
