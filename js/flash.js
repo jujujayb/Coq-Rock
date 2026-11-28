@@ -9,7 +9,7 @@
 
   function ouvrir(carte) {
     const img = carte.querySelector('img');
-    photo.src = img.src;
+    photo.src = carte.dataset.photo || img.src;   // data-photo = photo du burger pour la popin
     photo.alt = img.alt;
     num.textContent = carte.querySelector('.flash-num').textContent;
     titre.textContent = carte.querySelector('h3').textContent;
