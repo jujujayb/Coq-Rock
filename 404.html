@@ -11,17 +11,21 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Lexend+Peta:wght@400;700&family=Open+Sans:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/css/style.css">
+  <script src="/js/topbar.js" defer></script>
 </head>
 <body>
 
-  <header class="site-header">
+  <!-- ===== BARRE DE MENU (reste en haut quand on scrolle) ===== -->
+  <header class="topbar" id="topbar">
     <div class="container">
-      <a class="logo" href="/"><img src="/img/inlineLogotype.png" alt="Coq Rock" width="1352" height="285"></a>
-      <nav class="nav">
+      <a class="topbar-logo" href="/"><img src="/img/inlineLogotype.png" alt="Coq Rock" width="1352" height="285"></a>
+      <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="topnav"><span></span></button>
+      <nav class="nav topnav" id="topnav">
         <a href="/">Accueil</a>
         <a href="/carte.html">Menus</a>
         <a href="/flash-burgers.html">Flash Burgers</a>
         <a class="lang" href="/en/" lang="en" hreflang="en">EN</a>
+        <a class="cta" href="/carte.html">Voir la carte</a>
       </nav>
     </div>
   </header>

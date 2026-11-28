@@ -10,6 +10,7 @@ Site statique (HTML + CSS, sans WordPress, sans base de données) de **coqrock.f
 | `carte.html` | La carte : plats, boissons, menus et prix |
 | `flash-burgers.html` | L'historique des Flash Burgers |
 | `css/style.css` | Le style général (couleurs, polices, mise en page) |
+| `js/topbar.js` | La barre de menu du haut (scroll + menu burger sur mobile), commune à toutes les pages |
 | `css/carte.css` | Le style de la page carte (look du menu imprimé) |
 | `en/` | La version anglaise : `en/index.html`, `en/menu.html`, `en/flash-burgers.html` |
 | `img/` | Logos et photos (`img/flash/` = photos des flash burgers) |

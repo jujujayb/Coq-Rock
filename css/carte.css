@@ -10,13 +10,12 @@
   background: var(--fond);
   font-family: var(--font-menu);
 }
-.page-carte .site-header { background: transparent; }
 
 .carte { max-width: 900px; margin: 0 auto; padding: 0 16px 40px; }
 
 /* ---------- Barre des rubriques (suit le scroll) ---------- */
 .carte-nav {
-  position: sticky; top: 0; z-index: 40;
+  position: sticky; top: 68px; z-index: 40;  /* juste sous la barre de menu */
   display: flex; gap: 8px; justify-content: center;
   padding: 12px 16px; margin: 8px 0 48px;
   background: rgba(11, 16, 22, .92);
@@ -44,7 +43,7 @@
   font-size: .32em; margin-left: 10px; letter-spacing: .02em; white-space: nowrap;
 }
 
-.bloc { margin: 0 0 72px; scroll-margin-top: 90px; position: relative; }
+.bloc { margin: 0 0 72px; scroll-margin-top: 150px; position: relative; }
 
 /* Cadre orange (burgers, fish & chips) */
 .cadre { border: 2px solid var(--rouge); padding: 0 32px 28px; margin-top: 2.2rem; }
@@ -142,7 +141,8 @@
 }
 
 @media (max-width: 700px) {
-  .carte-nav { padding: 10px 16px; margin-bottom: 32px; }
+  .carte-nav { padding: 10px 16px; margin-bottom: 32px; top: 60px; }
+  .bloc { scroll-margin-top: 130px; }
   .carte-nav a { font-size: .9rem; padding: 5px 11px 2px; }
   .cadre { padding: 0 16px 22px; }
   .cadre > .gros-titre { margin-left: -24px; }
