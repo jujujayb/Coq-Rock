@@ -39,6 +39,10 @@
   transition: background .2s, color .2s, border-color .2s;
 }
 .carte-nav a:hover, .carte-nav a.actif { background: var(--rouge); border-color: var(--rouge); color: #000; opacity: 1; }
+/* Sur ordinateur : les rubriques remplissent toute la largeur, toutes de la même taille */
+@media (min-width: 761px) {
+  .carte-nav a { flex: 1 1 0; text-align: center; white-space: nowrap; }
+}
 
 /* ---------- Blocs et gros titres ---------- */
 .bloc { margin: 0 0 var(--section); scroll-margin-top: calc(var(--barre) + 80px); position: relative; }
