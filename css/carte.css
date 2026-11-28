@@ -121,8 +121,11 @@
   font-family: var(--font-gros); font-weight: 400; color: var(--rouge);
   font-size: 1.7rem; margin: 26px 0 14px; letter-spacing: .02em;
 }
-.contenances { display: flex; gap: 14px; justify-content: flex-end; color: var(--creme); font-size: .8rem; font-weight: 700; margin-bottom: 6px; }
-.liste .multi .prix { display: inline-grid; grid-auto-flow: column; grid-auto-columns: 4.2em; text-align: right; }
+.colonnes.une-colonne { grid-template-columns: 1fr; }
+/* Prix sur plusieurs colonnes (25cl / 50cl…) : même largeur pour l'entête et les prix */
+.contenances { display: flex; justify-content: flex-end; color: var(--creme); font-size: .85rem; font-weight: 700; margin-bottom: 4px; }
+.contenances span { width: 6rem; text-align: right; }
+.liste .multi .prix { display: inline-grid; grid-auto-flow: column; grid-auto-columns: 6rem; text-align: right; }
 
 /* ---------- Menus spéciaux ---------- */
 .menus-speciaux { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
@@ -158,5 +161,6 @@
   .tenders-cols > div + div { border-left: 0; padding-left: 0; }
   .tenders-coq { width: 105px; left: -4px; }
   .fish .picto-fish { width: 96px; right: 8px; top: 16px; }
-  .liste .multi .prix { grid-auto-columns: 3.8em; }
+  .liste .multi .prix { grid-auto-columns: 3.6rem; }
+  .contenances span { width: 3.6rem; }
 }
