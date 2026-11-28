@@ -74,7 +74,7 @@
   display: flex; align-items: center; flex-wrap: wrap; gap: 14px 40px;
   margin-top: 26px; color: var(--creme); font-weight: 700; font-size: 1.35rem;
 }
-.en-menu-titre { font-family: var(--font-gros); color: var(--rouge); font-weight: 400; font-size: 1.6rem; letter-spacing: .02em; }
+.en-menu-titre { font-family: var(--font-gros); color: var(--rouge); font-weight: 400; font-size: 1.35rem; letter-spacing: .02em; }
 .option { display: inline-flex; align-items: center; gap: 8px; white-space: nowrap; }
 .picto { width: 34px; height: 34px; color: #fff; flex: none; }
 
@@ -146,7 +146,8 @@
   .carte-nav a { font-size: .9rem; padding: 5px 11px 2px; }
   .cadre { padding: 0 16px 22px; }
   .cadre > .gros-titre { margin-left: -24px; }
-  .en-menu { gap: 12px 24px; font-size: 1.15rem; }
+  .en-menu { gap: 10px 24px; font-size: 1.15rem; }
+  .en-menu-titre { flex-basis: 100%; font-size: 1.15rem; margin-bottom: -2px; }
   .picto { width: 28px; height: 28px; }
   .tenders { padding: 0 16px 130px; clip-path: polygon(0 0, 100% 0, 100% 95%, 0 100%); }
   .tenders-titre { margin: 0 -6px 20px; }
