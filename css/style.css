@@ -136,8 +136,8 @@ h1, h2 { color: var(--orange); font-size: clamp(2rem, 5vw, 3rem); }
 /* ---------- Boutons ---------- */
 .bouton {
   display: inline-block; background: var(--orange); color: var(--blanc);
-  font-family: var(--texte); font-weight: 700; text-transform: uppercase;
-  text-decoration: none; padding: 12px var(--e-3); letter-spacing: .04em; line-height: 1.2;
+  font-family: var(--texte); font-weight: 700;
+  text-decoration: none; padding: 12px var(--e-3); line-height: 1.2;
 }
 
 /* ---------- Accueil ---------- */
@@ -164,9 +164,16 @@ main > .section:last-child { padding-bottom: var(--section); }
 
 /* Avis */
 .avis { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: var(--e-3); margin-top: var(--e-5); text-align: left; }
-.avis blockquote { margin: 0; padding: var(--e-3); border: 1px solid var(--gris); font-size: 15px; }
-.avis blockquote p { margin: var(--e-1) 0 var(--e-2); }
-.avis cite { display: block; font-style: normal; font-weight: 700; color: var(--orange); }
+.avis blockquote {
+  margin: 0; padding: var(--e-3); border: 1px solid var(--gris); font-size: 15px;
+  display: flex; flex-direction: column;   /* toutes les cartes ont la même hauteur */
+}
+/* Même longueur de texte pour tous les avis : coupé après 4 lignes avec « … » */
+.avis blockquote p {
+  margin: var(--e-1) 0 var(--e-2);
+  display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 4; line-clamp: 4; overflow: hidden;
+}
+.avis cite { display: block; margin-top: auto; font-style: normal; font-weight: 700; color: var(--orange); }
 .etoiles { color: #fcb900; letter-spacing: 2px; }
 
 /* ---------- Flash burgers ---------- */

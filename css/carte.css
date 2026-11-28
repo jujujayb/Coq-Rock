@@ -32,8 +32,8 @@
 .carte-nav .container::-webkit-scrollbar { display: none; }
 .carte-nav a {
   flex: none;
-  font-family: var(--font-menu); font-weight: 700; text-transform: uppercase;
-  font-size: .8rem; letter-spacing: .05em; line-height: 1;
+  font-family: var(--font-menu); font-weight: 700;
+  font-size: .9rem; line-height: 1;
   color: #fff; text-decoration: none;
   border: 1px solid rgba(255,255,255,.85); padding: 9px 14px;
   transition: background .2s, color .2s, border-color .2s;
