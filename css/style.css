@@ -78,7 +78,7 @@ h2 { font-size: clamp(1.4rem, 3vw, 2rem); }
 .topnav a:not(.lang):not(.cta):hover::after, .topnav a.actif::after { transform: scaleX(1); }
 .topnav .cta {
   background: var(--orange); color: var(--blanc); font-weight: 700;
-  padding: 8px 18px; border-radius: 999px; transition: transform .2s, box-shadow .2s;
+  padding: 8px 18px; border-radius: 0; transition: transform .2s, box-shadow .2s;
 }
 .topnav .cta:hover { color: var(--blanc); transform: translateY(-1px); box-shadow: 0 6px 18px rgba(221, 88, 53, .45); }
 .burger { display: none; background: none; border: 0; width: 44px; height: 44px; cursor: pointer; padding: 10px; }
