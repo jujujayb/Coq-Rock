@@ -118,11 +118,11 @@
   position: relative; top: var(--e-3);
 }
 .tenders-titre span { display: inline-block; }   /* taille ajustée en JS pour remplir la barre */
-.tenders-cols { display: grid; grid-template-columns: .85fr 1.6fr; gap: 0 var(--e-4); }
+.tenders-cols { display: grid; grid-template-columns: .85fr 1.6fr; gap: 0 var(--e-4); align-items: start; margin-top: var(--e-3); }  /* le trait du milieu s'arrête avec le texte */
 .tenders-cols > div + div { border-left: 2px solid rgba(255,255,255,.35); padding-left: var(--e-4); }
 .tenders h3 {
   font-family: var(--font-gros); font-weight: 400; color: #fff; font-size: 1.9rem;
-  margin: var(--e-3) 0 var(--e-2); letter-spacing: .02em;
+  margin: 0 0 var(--e-2); letter-spacing: .02em;
 }
 .tenders h3 small { display: block; font-family: var(--font-menu); font-weight: 700; font-size: .9rem; margin-top: 4px; }
 .tenders .pointilles { border-color: var(--creme); }
@@ -181,7 +181,7 @@
   .tenders::before { clip-path: polygon(0 0, 100% 0, 100% 95%, 0 100%); }
   .tenders-titre { margin: 0 -6px var(--e-2); font-size: 5.2vw; padding: 14px 12px 8px; }
   .tenders-cols { grid-template-columns: 1fr; }
-  .tenders-cols > div + div { border-left: 0; padding-left: 0; }
+  .tenders-cols > div + div { border-left: 0; padding-left: 0; margin-top: var(--e-4); }
   .tenders-coq { width: 150px; left: calc(-1 * var(--gouttiere)); bottom: -46px; }
   .fish .picto-fish { width: 96px; right: var(--e-1); top: var(--e-2); }
   .menus-speciaux { grid-template-columns: 1fr; }
