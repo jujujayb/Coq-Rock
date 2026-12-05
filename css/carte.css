@@ -63,8 +63,10 @@
   display: inline-block; background: var(--fond);
   margin: -.55em 0 var(--e-3) calc(-1 * var(--e-4) - 2px); padding: 0 var(--e-2) 0 0;
 }
+/* Étoile centrée pile sur le coin bas-droit du cadre */
 .cadre-etoile::after {
-  content: "✦"; position: absolute; right: -13px; bottom: -20px;
+  content: "✦"; position: absolute; right: -16px; bottom: -16px;
+  width: 34px; height: 34px; display: flex; align-items: center; justify-content: center;
   color: var(--rouge); font-size: 34px; line-height: 1;
 }
 
