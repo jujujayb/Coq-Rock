@@ -87,8 +87,8 @@ h1, h2 { color: var(--orange); font-size: clamp(2rem, 5vw, 3rem); }
   box-shadow: 0 6px 24px rgba(0, 0, 0, .35);
 }
 .topbar .container { display: flex; align-items: center; justify-content: space-between; height: var(--barre); gap: var(--e-2); }
-.topbar-logo img { height: 34px; width: auto; transition: transform .2s; }
-.topbar-logo:hover img { transform: rotate(-3deg) scale(1.04); }
+.topbar-logo img { height: 34px; width: auto; }
+.topbar-logo:hover { opacity: 1; }   /* pas d'effet au survol du logo */
 .topnav { align-items: center; gap: var(--e-3); }
 .topnav a:not(.lang):not(.cta) { position: relative; padding: 4px 0; }
 .topnav .cta {
