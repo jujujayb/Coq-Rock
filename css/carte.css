@@ -118,7 +118,7 @@
   position: relative; top: var(--e-3);
 }
 .tenders-titre span { display: inline-block; }   /* taille ajustée en JS pour remplir la barre */
-.tenders-cols { display: grid; grid-template-columns: .85fr 1.6fr; gap: 0 var(--e-4); align-items: start; margin-top: var(--e-3); }  /* le trait du milieu s'arrête avec le texte */
+.tenders-cols { display: grid; grid-template-columns: .85fr 1.6fr; gap: 0 var(--e-4); align-items: start; margin-top: calc(var(--e-4) + var(--e-3)); }  /* le trait du milieu s'arrête avec le texte ; +24px car le titre est décalé vers le bas */
 .tenders-cols > div + div { border-left: 2px solid rgba(255,255,255,.35); padding-left: var(--e-4); }
 .tenders h3 {
   font-family: var(--font-gros); font-weight: 400; color: #fff; font-size: 1.9rem;
