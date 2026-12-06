@@ -134,8 +134,10 @@
 
 /* ---------- Fish & chips ---------- */
 .fish .cadre { padding-top: var(--e-4); }
-.fish .cadre > .gros-titre { margin: 0 0 var(--e-3); padding: 0; background: none; }
-.fish .picto-fish { position: absolute; right: var(--e-3); top: var(--e-3); width: 150px; height: auto; }
+/* Titre à gauche, poisson à droite, centrés sur la même ligne */
+.fish-tete { display: flex; align-items: center; justify-content: space-between; gap: var(--e-2); margin-bottom: var(--e-3); }
+.fish .fish-tete .gros-titre { margin: 0; }
+.fish .picto-fish { width: 84px; height: auto; flex: none; }
 
 /* ---------- Petites sections (accompagnements, boissons…) ---------- */
 .colonnes { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 0 var(--e-5); }
@@ -185,7 +187,7 @@
   .tenders-cols { grid-template-columns: 1fr; }
   .tenders-cols > div + div { border-left: 0; padding-left: 0; margin-top: var(--e-4); }
   .tenders-coq { width: 150px; left: calc(-1 * var(--gouttiere)); bottom: -46px; }
-  .fish .picto-fish { width: 96px; right: var(--e-1); top: var(--e-2); }
+  .fish .picto-fish { width: 60px; }
   .menus-speciaux { grid-template-columns: 1fr; }
   .liste .multi .prix { grid-auto-columns: 3.6rem; }
   .contenances span { width: 3.6rem; }
